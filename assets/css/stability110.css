@@ -1,0 +1,19 @@
+/* 110: stable geometry before deferred enhancements arrive. */
+html .experience-hero {position:relative;}
+html .experience-hero>.sky-section-tools {position:absolute;top:1rem;right:1rem;margin:0;min-height:32px;}
+html .experience-hero>.sky-section-tools .section-constellation {max-width:68px;}
+html .experience-hero>.experience-back {max-width:calc(100% - 120px);}
+html .cosmic-motion-controls {position:fixed;z-index:60;display:flex;align-items:center;right:max(.6rem,env(safe-area-inset-right));bottom:max(.6rem,env(safe-area-inset-bottom));width:auto;max-width:calc(100vw - 1.2rem);border:1px solid #b9a2e633;border-radius:999px;background:#11162bd9;overflow:hidden;}
+html.arcade-app .arcade-filters[hidden] {display:flex!important;visibility:hidden;pointer-events:none;}
+html.arcade-app .arcade-app-actions {min-height:100px;}
+html.arcade-app [data-arcade-install-help] summary {min-height:44px;line-height:1.6;padding-block:.5rem;}
+html.arcade-app [data-arcade-offline] {min-height:3.5em;margin:.5rem 0 0;line-height:1.75;}
+html :is(.access-dialog,.journal-view) {scrollbar-gutter:stable;}
+html .access-dialog form {min-width:0;}
+html .access-dialog :is(input,button) {max-width:100%;box-sizing:border-box;}
+html .access-dialog input {min-width:0;width:100%;}
+@media(max-width:600px) {html .cosmic-motion-controls button {font-size:11px!important;} html .experience-hero>.sky-section-tools {right:.75rem;top:.75rem;}}
+html.arcade-app .arcade-app-actions{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(64px,auto) minmax(3.5em,auto);align-items:start}html.arcade-app .arcade-app-actions>:is(button,details){grid-area:1/1;margin:0;justify-self:start}html.arcade-app .arcade-app-actions>[data-arcade-offline]{grid-area:2/1;margin:0}
+@media(max-width:600px){html.arcade-app .arcade-filters,html.arcade-app .arcade-filters[hidden]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}html.arcade-app .arcade-filters button{min-height:44px;min-width:0;padding:.5rem .65rem}}
+
+html #main.experience-page.travel-page{width:100%;max-width:none;margin-inline:0;}

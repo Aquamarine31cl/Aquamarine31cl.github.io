@@ -228,20 +228,29 @@
           "thumbnail": "/images/travel/preview-104/kamakura-3.jpg",
           "width": 1086,
           "height": 1448,
-          "alt": "Enoden train beside a coastal station",
-          "caption": "Exact location unconfirmed · Kamakura",
+          "alt": "Hase Station on the Enoden line, Kamakura",
+          "caption": "Hase Station on the Enoden line, Kamakura",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "Enoden railway station — exact station unresolved",
-            "captionZh": "江之电站台，具体车站待核实",
+            "status": "verified",
+            "landmark": "江之电长谷站",
+            "captionZh": "镰仓江之电长谷站",
             "evidence": [
               {
-                "url": "https://www.shonan-monorail.co.jp/transfer/pdf/transfer-st-shonanenoshima.pdf",
-                "title": "Shonan Monorail official transfer map"
+                "url": "https://www.kmew.co.jp/sotomo/article/index18.html",
+                "title": "KMEW 建材厂官方 — 长谷站 SOLIDO 外墙改造案例，附站台照片"
+              },
+              {
+                "url": "https://prtimes.jp/main/html/rd/p/000000049.000076987.html",
+                "title": "江之岛电铁发布 — 长谷站1号藤泽方向、2号镰仓方向站台与改札"
+              },
+              {
+                "url": "https://www.kmew.co.jp/sotomo/assets/img/article18/img_cont_18_15.jpg",
+                "title": "KMEW 官方长谷站站台案例照片"
               }
             ],
-            "reason": "可辨江之电绿色列车及藤泽方向指示，但没有可读站名；不能凭相似站棚定为某站。"
+            "reason": "本轮原尺寸图可见木构站棚、对侧铁黑色横铺外墙及斜屋顶、1号站台的稻村崎/江之岛/藤泽方向牌。KMEW 官方长谷站案例给出同组站舍外墙、木构棚架与同向站台照片；江之电自发布资料确认长谷站1号为藤泽方向。多特征与站台编号共同匹配，可由待核实升级为长谷站；不进一步指认拍摄日期、列车班次。",
+            "reviewedAt": "2026-11-22"
           }
         }
       ],
@@ -430,7 +439,26 @@
                 "title": "Hananomiyako Park official site"
               }
             ],
-            "reason": "富士山可确认，同区域多处公园都有花田；没有湖岸或园牌，不能将候选花之都公园写成确认。"
+            "reason": "复查原尺寸图确认富士山轮廓及近景多色花田，画面右端有林坡但无园牌、独特道路或建筑。官方资料说明花之都公园有富士山背景花田，却未给出这张三色堇花带及林坡的唯一对应。山体可确认，不等于花园可确认。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.hananomiyakokouen.jp/contents/kaika/",
+                  "title": "山中湖花之都公园官方花期资料（候选）"
+                },
+                {
+                  "url": "https://www.mlit.go.jp/kankocho/content/001473846.pdf",
+                  "title": "日本观光厅 — Hana no Miyako Park"
+                },
+                {
+                  "url": "https://www.fuji-yoshida.com/page/54",
+                  "title": "富士吉田观光官方 — 花之都公园介绍"
+                }
+              ]
+            }
           }
         },
         {
@@ -472,7 +500,18 @@
                 "title": "Fujiyoshida City — Arakurayama Sengen Park"
               }
             ],
-            "reason": "仅有花枝，不含地点标识；不能由同组忠灵塔照片反推这张也在同一公园。"
+            "reason": "原图仍只有花枝和完全失焦的背景，底部模糊牌面不能阅读，没有足以排除其他樱花地点的地物。本轮不把同行程另一张忠灵塔图片当作本张拍摄证据。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.city.fujiyoshida.yamanashi.jp/page/13101.html",
+                  "title": "富士吉田市 — 新仓山浅间公园（候选排查）"
+                }
+              ]
+            }
           }
         }
       ],
@@ -549,7 +588,26 @@
                 "title": "NParks — Coastal Park Connector"
               }
             ],
-            "reason": "棕榈、石堤及船只可见于东海岸、樟宜等地；官方步道资料不能给出唯一对应。"
+            "reason": "原图直角折弯、先沿海平伸再上翘的椰干比普通海岸树更有辨识度；检索得到巴拉湾阁楼旁直角椰树的独立游客记录。官方资料确认巴拉湾小岛位置，但没有以本张树干、石堤形状逐一对应的官方影像；因此只能列可能，不能确认具体树或改写为东海岸公园。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.sentosa.com.sg/en/things-to-do/shops-and-services/posting-box-palawan-beach/",
+                  "title": "圣淘沙官方 — 巴拉湾海滩南端小岛及吊桥地点"
+                },
+                {
+                  "url": "https://travelnews.qunar.com/ugc/singapore-palawan-beach-free-southernmost-point",
+                  "title": "游客实拍记录 — 巴拉湾阁楼旁海边直角椰树（辅助线索）"
+                },
+                {
+                  "url": "https://www.sentosa.com.sg/-/media/sentosa/campaign-jubilee/thesentosastory2023.pdf",
+                  "title": "圣淘沙官方历史资料 — 巴拉湾离岸小岛及海岸营建"
+                }
+              ]
+            }
           }
         }
       ],
@@ -871,7 +929,26 @@
                 "title": "上海市文化和旅游局 — 共青森林公园彼得兔主题活动（比对候选）"
               }
             ],
-            "reason": "画面可见蓝外套兔子塑像和游乐设施，但没有园名标识。已检索共青森林公园彼得兔布景，仍缺少与照片中整组景物对应的证据，不能把主题相同等同于地点确认。"
+            "reason": "本轮高分图显示红衣蓝背带裤兔像、白兔与小鹿塑像、螺旋糖果装饰、不锈钢弯滑梯、蜂巢栏板。旧报告直接称“彼得兔”没有充分角色证据，应改为兔子造景；共青森林公园彼得兔活动也不足以定位。辰山、棒棒糖街区及儿童园资料尚未找到整套设施的一一匹配，维持待核实。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.csnbgsh.com/portal/ticket/guide",
+                  "title": "辰山植物园官方（候选排查）"
+                },
+                {
+                  "url": "https://sghexport.shobserver.com/html/toutiao/2022/10/21/885118.html",
+                  "title": "上海文旅供稿 — 上海无动力儿童乐园盘点（候选排查）"
+                },
+                {
+                  "url": "https://www.waspeak.com/project/s/lollipop-street-100.html",
+                  "title": "金杨陆悦棒棒糖街区乐园设计介绍（排除明显不同的候选）"
+                }
+              ]
+            }
           }
         }
       ],
@@ -1036,7 +1113,22 @@
                 "title": "南京市民族宗教事务局 — 灵谷寺简介（比对候选）"
               }
             ],
-            "reason": "虽有三个拱门、红墙与宽台阶，但图上门额不清，顶部重檐楼阁和庭园布局与常见灵谷红山门不完全一致。检索栖霞寺、朝天宫、灵谷寺后仍无可靠一一匹配，不应编成确定寺庙。"
+            "reason": "原尺寸图显示三拱门红墙之上另有重檐主楼及侧亭，前景宽台阶有日晷式石器、成片球形灌木。与灵谷红山门的绿色琉璃屋顶、门额和狮子配置不完全吻合，不能借三拱门特征确认灵谷寺；门额无法读出，继续保留未定。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/lgjq/",
+                  "title": "南京市中山陵园管理局 — 灵谷景区红山门"
+                },
+                {
+                  "url": "https://mzzjj.nanjing.gov.cn/mzzj/njzjgk/njfj/201809/t20180927_1198632.html",
+                  "title": "南京市民族宗教事务局 — 灵谷寺"
+                }
+              ]
+            }
           }
         }
       ],
@@ -1097,7 +1189,26 @@
                 "title": "深圳市大鹏新区政府 — 国家基因库建筑（相邻组候选排查）"
               }
             ],
-            "reason": "蓝色玻璃楼、米色山墙楼、棕榈和四圆喷泉都无可读地点标识；不能仅因同组三张就认定为国家基因库，也不足以确认某大学校园。"
+            "reason": "高分图可见五个相连圆形浅池、蓝玻璃白小砖楼、后方米色尖山墙楼和棕榈。深大官方常见广场是中央浑天仪式单圆喷泉，不能与这组五池混同；暂无楼名、门牌或精确设施匹配，不升级为深圳大学，更不由同组国家基因库照片推断地点。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://archives.szu.edu.cn/info/1017/1069.htm",
+                  "title": "深圳大学档案馆 — 校园雕塑与球形喷泉照片"
+                },
+                {
+                  "url": "https://en.szu.edu.cn/info/1013/1402.htm",
+                  "title": "深圳大学官方 — 校园广场照片"
+                },
+                {
+                  "url": "https://www.gooood.cn/shenzhen-university-campus-environment-enhancement.htm",
+                  "title": "深圳大学环境提升设计案例（候选排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -1158,7 +1269,26 @@
                 "title": "澳门旅游局 — 珠海及周边游览官方资料（地标比对）"
               }
             ],
-            "reason": "画面只有沿水高楼和一线灯光，缺少日月贝、渔女、口岸或可读建筑名；不能确定是情侣路、湾仔向澳门望去还是其他海岸，也不能据分组强行确认镜头内建筑属于珠海。"
+            "reason": "本轮原尺寸图中部确有暖黄色亮灯塔，具有中段拱窗、圆形灯室/栏台、尖顶，右侧低矮临海玻璃建筑及城市楼群与海滨泳场爱情邮局线索相合。建设运营方与施工方的原始资料确认该处地中海式圆塔。漫画缩小地标细节且后方桥尚未对应，故保留可能而不硬称确认；不猜拍摄船位。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.zhzf-group.com/news/info.aspx?itemid=1250",
+                  "title": "珠海正方集团官方 — 城市客厅与爱情邮局圆形灯塔"
+                },
+                {
+                  "url": "https://5bur.cscec.com/oa/whjs/202305/3670431.html",
+                  "title": "中国建筑官方项目记录 — 爱情邮局与海滨泳场灯塔"
+                },
+                {
+                  "url": "https://www.ulifestyle.com.hk/community/detailpost/fc51f939-a508-42b3-8b59-a0e78f444a94/打卡熱點/Yammie_To0416/317144",
+                  "title": "游客实拍 — 爱情邮局灯塔夜景（辅助比对）"
+                }
+              ]
+            }
           }
         },
         {
@@ -1290,7 +1420,22 @@
                 "title": "杭州市拱墅区政府 — 小河直街历史街区（周边候选排查）"
               }
             ],
-            "reason": "两层临水建筑、假山、柳树、荷叶与小岛雕塑没有独一标识；不能只凭江南园林风格写成郭庄、胡雪岩故居或西溪某园，更不能从同组三张推断一定相邻。"
+            "reason": "本轮看清小岛上是三名古装人物和小船、背后现代两层仿古建筑有双烟囱与遮阳伞；未找到建筑及雕塑同时对应的原始资料。三人雕塑并不足以确认白娘子许仙，更不能由杭州标签推断知味观味庄、郭庄或某西湖码头。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.archina.com/index.php?a=show&g=works&id=16066&m=index",
+                  "title": "中建设计 — 西湖湖滨街区与知味观等立面改造（候选排查）"
+                },
+                {
+                  "url": "https://m.thepaper.cn/newsDetail_forward_30065510",
+                  "title": "杭州白蛇文化游线资料（雕塑题材候选，非地点证明）"
+                }
+              ]
+            }
           }
         }
       ],
@@ -1326,7 +1471,18 @@
                 "title": "无锡市政府英文网 — Main scenic spots in Wuxi（蠡园等候选）"
               }
             ],
-            "reason": "单孔石桥、白墙、小亭和水岸缺少桥名或园名；已与蠡园等园林候选比对，仍不能唯一确认，也不应因单孔桥一概写作鼋头渚长春桥。"
+            "reason": "原尺寸图看清单孔桥、中段栏板小字、对面白墙小门和近水长廊，栏板字仍不能可靠辨读。缺少园名，尚未将桥与蠡园或鼋头渚官方影像唯一匹配，不把常见江南石桥强行归入某园。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://en.wuxi.gov.cn/2025-10/15/c_1132577.htm",
+                  "title": "无锡市政府 — 蠡园等景点资料（候选排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -1376,7 +1532,22 @@
                 "title": "中共无锡市委宣传部 — 运河汇工业景观（候选比对）"
               }
             ],
-            "reason": "可见狭高钢架塔、菱形光构件、河岸步桥和百威红车，但检索尚未找到对应官方地标。此塔形明显不是妙光塔或龙光塔，不能仅凭无锡分组强行取名。"
+            "reason": "高分图确认长条钢塔中上部菱形发光件、顶端机械装置、百威售卖车、河面步桥及商业立面，但没有可读地名。无锡夜景资料仍未找到对应结构；这是现代构筑物，不能写成妙光塔、龙光塔等古塔。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://xcb.wuxi.gov.cn/doc/2025/05/04/4576428.shtml",
+                  "title": "无锡市委宣传部 — 运河汇工业景观（候选排查）"
+                },
+                {
+                  "url": "https://www.wuxi.gov.cn/doc/2025/05/30/4583408.shtml",
+                  "title": "无锡市政府 — 运河光影景观（候选排查）"
+                }
+              ]
+            }
           }
         }
       ],
@@ -1814,7 +1985,18 @@
                 "title": "浙江省文物相关资料：沈园考古调查"
               }
             ],
-            "reason": "图中主要为太湖石、树木和灰瓦白墙，没有可读标牌或独有的园林建筑；检索沈园资料未得到唯一匹配，不能据叠石断言沈园。"
+            "reason": "逐图复查看到的是多孔叠石、大树与白墙灰瓦侧面，没有可读标牌、独有碑刻或园林布局。太湖石是大量江南园林共有要素，不能从这一局部确认沈园；未找到唯一原图匹配，维持未定。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://lhsr.sh.gov.cn/jnylwh/20210629/f87fd9e310654016801d71f743c8b7f9.html",
+                  "title": "上海市绿化和市容管理局 — 太湖石在江南园林中的普遍应用（特征排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -1999,20 +2181,29 @@
           "thumbnail": "/images/travel/preview-104/qingdao-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Red rooftops in Qingdao’s old town",
-          "caption": "Exact location unconfirmed · Qingdao",
+          "alt": "Qingdao Old Town, with Christ Church and St. Michael’s Cathedral",
+          "caption": "Qingdao Old Town, with Christ Church and St. Michael’s Cathedral",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "青岛老城；具体地标与机位待核实",
-            "captionZh": "青岛老城；具体地标待核实",
+            "status": "verified",
+            "landmark": "青岛老城：江苏路基督教堂及浙江路天主教堂",
+            "captionZh": "青岛老城：江苏路基督教堂与浙江路天主教堂",
             "evidence": [
               {
-                "url": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520364.shtml",
-                "title": "青岛政务网：小鱼山公园及周边景观"
+                "url": "https://news.qingdaonews.com/qingdao/2015-01/09/content_10860746.htm",
+                "title": "青岛新闻网原始摄影报道 — 江苏路基督教堂绿顶钟楼"
+              },
+              {
+                "url": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqtsjd/202009/t20200910_521996.shtml",
+                "title": "青岛政务网 — 浙江路天主教堂双尖塔"
+              },
+              {
+                "url": "https://shandong-chorography.org/database/d2/section/1/article/971/",
+                "title": "山东地情档案 — 青岛江苏路15号基督教堂"
               }
             ],
-            "reason": "已看大面积红瓦屋顶与远处楼群，检索小鱼山、信号山相关景观，但无法从漫画图可靠识别独有建筑或区分观景点。不能只把“红瓦屋顶”换成一个未经确认的山名。"
+            "reason": "本轮原尺寸图能清楚分辨左前景黄墙红顶、绿色尖顶钟楼的江苏路基督教堂；远处右侧另一座教堂是双红色尖塔的浙江路天主教堂。两座可辨地标足以把泛称红屋顶改为具体教堂组合；本结论只识别照片中景物，不把未核实的拍摄点写成信号山或小鱼山。",
+            "reviewedAt": "2026-11-22"
           }
         }
       ],
@@ -2208,7 +2399,18 @@
                 "title": "互助县政府：景区简介"
               }
             ],
-            "reason": "植物果序特写缺少地形、建筑或标牌。即使当地存在南门峡景区，也无法凭这一特写确认拍摄地点；不继续把南门峡当作事实。"
+            "reason": "高分图只有长毛果序、藤茎与浅景深叶片，没有任何地理识别物；即使辨认植物种类，其分布也无法定位到南门峡。没有原照片EXIF或拍摄人记录，地点无法由这一特写独立确认。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.huzhu.gov.cn/",
+                  "title": "互助县政府 — 南门峡等地方资料（候选排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -2229,7 +2431,18 @@
                 "title": "互助县政府：景区简介"
               }
             ],
-            "reason": "直路与两侧行道树属于常见景观，没有五峰寺建筑、景区标牌等识别物。检索互助景区资料未找到唯一对应道路，不能用旧caption证明地点。"
+            "reason": "复查看到两侧行道树、远处车辆与右侧草垛，缺少路标、里程牌、寺庙或唯一山形。官方资料确认有五峰镇并不能证明这条道路位于五峰；不保留旧caption的具体地点作为事实。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.huzhu.gov.cn/__local/F/3A/0B/84D2980E2D69364CDD8FDD72007_59E0F5D4_3A6A59.pdf",
+                  "title": "互助县规划资料 — 南门峡、五峰等乡镇（候选排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -2368,7 +2581,18 @@
             "landmark": "湿地具体地点待核实",
             "captionZh": "湿地地点待核实",
             "evidence": [],
-            "reason": "已逐图检查并检索伊犁那拉提河谷草原及昭苏湿地候选；低山、平坦湿地与河汊缺少唯一地标，未找到可靠原始图像匹配，不强行命名景点。"
+            "reason": "原图有平坦河滩、低山、草地、远处零散棚房，但没有独特山峰、道路或标识；昭苏、伊犁其他河谷都可能出现这种组合。尚未取得与河岸折线及棚房布置相同的原始影像，不升级为夏塔、那拉提或昭苏湿地。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.zhaosu.gov.cn/zsx/c113824/201903/1f24edfd521f40a09693a05af0eaa960.shtml",
+                  "title": "昭苏县政府 — 夏塔河支流地理资料（候选排查，非照片定位证据）"
+                }
+              ]
+            }
           }
         },
         {
@@ -2444,7 +2668,22 @@
             "landmark": "围栏所在地待核实；不能确认国境线",
             "captionZh": "围栏地点待核实；国境线未证实",
             "evidence": [],
-            "reason": "已看山坡、野花与铁丝围栏并检索博州边境景观；没有界碑、口岸或标牌，普通防护围栏不能证明这里是国境线。旧caption中的“border”证据不足。"
+            "reason": "高分图显示草坡、刺丝围栏和野花，没有界碑、坐标、警示牌或可识别口岸建筑。区域存在边境草场不是这张照片位于国境的证据，无法排除景区防护、牧场或其他管制围栏。维持地点及border均未证实。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.xjboz.gov.cn/xjboz/c126054/202608/6b37580b8d304574bf4d61538473c6f1.shtml",
+                  "title": "博州政府 — 边境草场区域资料（候选排查）"
+                },
+                {
+                  "url": "https://www.btzx.com.cn/web/2026/1/5/ARTI1767579679044374.html",
+                  "title": "兵团在线转新疆日报 — 阿拉套山边境地理资料（候选排查）"
+                }
+              ]
+            }
           }
         },
         {
@@ -2569,7 +2808,24 @@
                 "title": "西安曲江新区：曲江景观资料（候选排查）"
               }
             ],
-            "reason": "已看原图并检索西安唐风雕塑、大唐芙蓉园仕女区及雁塔广场：圆形水池中央立有仕女，圆柱基座周围另有小型人物群。未找到可一一对应的原始作品资料，不能编造“贵妃像”等名称，所列候选资料不是定位证明。"
+            "reason": "重新核对完整图，并扩展到华清宫、大唐华清城春寒赐浴/霓裳羽衣/澡身浴德广场。画中是单名站立女性、脚边器物、圆柱周围多名侍女及双层圆盆；已找到的贵妃出浴汉白玉像和玄宗贵妃双人群像均不足以对应这个组合。不能将相似的唐风题材写成已确认的华清宫或大唐芙蓉园。图本身已漫画化，细节也可能经过重绘。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.gdmoa.org/Exhibition/Exhibitions/2012/xgwd_2012/201207/t20120705_9897.shtml",
+                  "title": "广东美术馆：潘鹤作品年表（华清池杨贵妃石像，材质对照）",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://sn.ifeng.com/shanxizhuanti/dthqc/",
+                  "title": "凤凰陕西：大唐华清城四广场和雕塑专题（候选对照）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ],
@@ -2843,7 +3099,24 @@
                 "title": "中国工商银行：黑龙江分行网点名录"
               }
             ],
-            "reason": "可识读中国工商银行招牌；红色历史建筑与圆拱窗尚未得到唯一建筑匹配。官方名录虽列中央大街支行地址，但不能把地址清单当作这张图就是该支行的证明。"
+            "reason": "新一轮按阳台音乐会而不是只按银行网点检索。官方与记者资料表明中央大街有多处阳台演出，不能由“阳台演出”直接认定马迭尔宾馆某个房间。漫画中工行字样、顶部圆窗弧形山花及阳台栏柱尚未找到同栋建筑的可靠匹配；银行名录只有地址，不能证明画中是中央大街218号。招牌也需有漫画前照片才可确认是否被重绘。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://travel.people.com.cn/n/2015/0720/c41570-27327919.html",
+                  "title": "新华社记者实地报道：中央大街阳台音乐及欧式建筑",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://hlj.cri.cn/n/20220705/9b0b86c5-a218-4fbf-cda2-7d06878b4dbd.html",
+                  "title": "国际在线：马迭尔阳台音乐现场摄影（候选对照）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3092,7 +3365,24 @@
                 "title": "墨竹工卡县政府：景点介绍（含思金拉措、直贡梯寺）"
               }
             ],
-            "reason": "仅有水面与草坡，未见石碑、寺院或可独立识别的地形。检索了墨竹工卡思金拉措等候选，未能唯一对应；不能直接改名思金拉措、纳木错或羊卓雍错。"
+            "reason": "扩大检查湖岸村落与山谷开口：照片并非只有草坡，也可见对岸一小片村落、成片黄色田地以及向山谷延伸的路或沟。这些信息仍不能唯一对应思金拉措。该名称在墨竹工卡与桑日相关官方资料中均出现，不能只搜到名称就把湖及行政归属定死；也没有证据改成纳木错或羊卓雍错。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.xzmzgk.gov.cn/mzfkxzf/tsmz/202606/7eec6faef90d4bef8a94d08d05399896.shtml",
+                  "title": "墨竹工卡县政府：思金拉措介绍",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://www.sangri.gov.cn/xwzx/snyw/202312/t20231214_128858.html",
+                  "title": "桑日县政府：思金拉措旅游线路（名称及行政候选排查）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3179,7 +3469,24 @@
                 "title": "科普图文：中国典型冰川景观（那曲三类冰川）"
               }
             ],
-            "reason": "能见蓝色冰舌、融水池与裸露岩壁，但缺乏山峰全貌和地名标识；检索萨普、布加岗日及依嘎候选后未能唯一匹配，不据冰洞形态指定某一冰川。"
+            "reason": "本轮对照依嘎及布加岗日冰川资料，画面没有可对应独特主峰、观景标牌或完整冰舌路线的结构。蓝色冰洞和磨蚀岩壁是冰川消融景观，不是某一冰川的专属标志。未能从局部景观建立唯一对应，保留待核实。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://wlt.xizang.gov.cn/xccx/lytg/202504/t20250401_470788.html",
+                  "title": "西藏文旅厅：环绕藏东最高峰——寻觅冰川之旅",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://m.tibet.cn/cn/ecology/202510/t20251020_7876273.html",
+                  "title": "中国西藏网：嘉黎县依嘎冰川原始摄影",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3200,7 +3507,24 @@
                 "title": "西藏自治区文旅厅：萨普冰川考察记"
               }
             ],
-            "reason": "窄幅湖泊和锯齿山脊不能单独排除那曲多个湖区；萨普官方资料可作候选参考，但现图主峰轮廓不足以坐实萨木错。"
+            "reason": "与本轮布加岗日/依嘎资料及上一轮萨普候选重新比较，当前图没有能一一对齐的完整主峰轮廓。左侧三角雪峰、中段连续尖齿山脊与窄湖面的组合虽然比泛称雪山更具体，但不足以坐实萨普或萨木错；不因同组另有冰川就认定三张为同一处。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://wlt.xizang.gov.cn/xccx/lytg/202504/t20250401_470788.html",
+                  "title": "西藏文旅厅：布加岗日及冰川群资料",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202106/t20210625_248190.html",
+                  "title": "西藏文旅厅：萨普冰川考察记（旧候选再排查）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3221,7 +3545,24 @@
                 "title": "西藏自治区文旅厅：萨普冰川考察记"
               }
             ],
-            "reason": "图中林灌与开阔冰舌可见，但缺少定位牌和确定峰形；与萨普/布加/依嘎候选资料不能建立唯一对应，不沿用行程地名强行认定。"
+            "reason": "本轮重点比较依嘎及其他有林灌覆盖的谷地冰川。图中前景乔灌木、左侧陡崖、中央冰舌和远方尖峰可以作为今后寻找漫画前照片的比对点，但未找到可靠同角度原始照片。图像搜索还返回海螺沟、贡嘎等异地景观，不能将搜索召回当成识别结果；也不据植被类型把照片改归四川或林芝。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://m.tibet.cn/cn/ecology/202510/t20251020_7876273.html",
+                  "title": "中国西藏网：依嘎冰川航拍及文字资料",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://wlt.xizang.gov.cn/xccx/lytg/202504/t20250401_470788.html",
+                  "title": "西藏文旅厅：藏东冰川景观资料",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ]
@@ -3278,7 +3619,24 @@
             "landmark": "",
             "captionZh": "昌都行程·草甸具体地点待核实",
             "evidence": [],
-            "reason": "林坡与紫花草甸缺少独有建筑或牌匾，不能从同组照片推出在孜珠寺附近。已对丁青/类乌齐候选做检索，暂无可靠唯一匹配。"
+            "reason": "复看可见河流弯曲穿过林坡下方，近景是成片紫色花甸。继续检索类乌齐康巴花都、伊日大峡谷、紫曲湿地等，官方资料虽描述花海、草场、湿地和森林，但没有此山形、河弯与花甸的唯一图像匹配。不能把描述相似直接当成康巴花都，也不能因同组孜珠寺照片认定就在寺旁。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://leiwuqi.changdu.gov.cn/lwqxrmzf/c105702/201906/ba4955beeace49f281617fd8b3a3406f.shtml",
+                  "title": "类乌齐县政府：康巴花都、伊日峡谷等自然景观",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://lyfz.changdu.gov.cn/cdslyj4/c101493/202005/47a47002052b4a319966b1a02be72c2d.shtml",
+                  "title": "昌都市旅发局：伊日温泉与伊日大峡谷",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3294,7 +3652,24 @@
             "landmark": "",
             "captionZh": "昌都行程·山脊具体地点待核实",
             "evidence": [],
-            "reason": "山脊经幡与谷地道路在藏东多地相似；缺少地名石和明确峰形，未能证实属于孜珠山观景点或类乌齐某处。"
+            "reason": "本轮重新检查前景岩柱及下方有黄边的步道。孜珠山是候选，但图中没有孜珠寺建筑或可唯一对应的六峰组合；谷地道路、农田和村落也未形成可靠匹配。类乌齐的宽谷同样不能靠绿地与经幡排除或确认，继续保留待核实。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://lyfz.changdu.gov.cn/cdslyj4/c102470/202212/e83e646cd38d4e76b9516703850eb138/files/de6b11d565e7431b8731c7f6e96a35fb.pdf",
+                  "title": "昌都市旅游专项规划：孜珠山栈道及区域景点（候选参考）",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://leiwuqi.changdu.gov.cn/lwqxrmzf/c105706/202007/a76c71bbb6ca407dabfac6319def7960.shtml",
+                  "title": "类乌齐县政府：自然地貌资料（候选参考）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ]
@@ -3369,7 +3744,24 @@
                 "title": "澜沧江源头科考现场报道：扎西乞瓦泉水区与吉富山地理源头"
               }
             ],
-            "reason": "看见草原泉眼、围栏和数块碑石，但漫画化的碑文不能可靠辨读。已检索澜沧江文化源头扎西乞瓦及地理源头资料；围栏、地形不足以唯一匹配，不把两种源头混为一谈。"
+            "reason": "本轮按泉眼、木桩围栏和三块独立石碑重新检索扎西乞瓦。科考记者资料确认该地为澜沧江文化源头，也有立碑活动，但未找到与当前三碑位置和泉眼形态相符的原始照片。漫画碑文不可稳定识读，不能把地理源头吉富山与文化源头扎西乞瓦混写。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.chinanews.com/cul/2014/07-14/6384276.shtml",
+                  "title": "中新网科考现场报道：澜沧江文化与地理双源头",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://www.chinawriter.com.cn/n1/2026/0104/c418954-40638625.html",
+                  "title": "中国作家网：《玉树记》实地记录（文化源头及相关碑刻）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3390,7 +3782,19 @@
                 "title": "贵南县政府：长江、黄河和澜沧江的源头"
               }
             ],
-            "reason": "宽阔谷地中的辫状河道缺少桥梁、城镇、碑牌等可定位物。玉树同时有通天河、当曲及澜沧江源流；画面无法排除这些候选，不能直接认定澜沧江。"
+            "reason": "新增注意到右前景两组岩柱和对岸尖齿状裸岩山脊，它们比河水颜色更适合作为匹配点，但尚无可靠的同一组合照片。检索长江源辫状河型研究与澜沧江源头报道，说明单凭辫状河不能选定澜沧江、通天河或当曲。没有桥名、道路牌或聚落名称支持具体河段。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://jsuese.scu.edu.cn/rc-pub/front/front-article/download/90275834/lowqualitypdf/%E9%95%BF%E6%B1%9F%E6%BA%90%E8%BE%AB%E7%8A%B6%E6%B2%B3%E5%9E%8B%E6%88%90%E5%9B%A0%E5%8F%8A%E6%BC%94%E5%8F%98%E8%B6%8B%E5%8A%BF%E5%88%86%E6%9E%90.pdf",
+                  "title": "四川大学期刊：长江源辫状河型成因及演变趋势（地貌非唯一性参考）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ]
@@ -3429,7 +3833,13 @@
             "landmark": "",
             "captionZh": "果洛行程·星空拍摄地点待核实",
             "evidence": [],
-            "reason": "仅有银河和黑色山脊剪影，没有能对应地表位置的标志物；星空本身不能证明果洛某座山或某个湖岸。检索当地景观不能形成唯一图像对应。"
+            "reason": "原图复看仍只有银河、低矮暗色山脊和几处远方灯光。检索果洛黄河源湖区资料没有带来可比对的地表锚点；星空本身不唯一对应经纬度，画面也没有时间或朝向信息。保留待核实，不将星空改名为阿尼玛卿、鄂陵湖或冬给措纳湖。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": []
+            }
           }
         },
         {
@@ -3450,7 +3860,24 @@
                 "title": "贵南县政府：黄河源区的扎陵湖与鄂陵湖"
               }
             ],
-            "reason": "可见湖水、远岸和前景刻经石堆，未见湖名石或独有岸线。对扎陵湖、鄂陵湖候选检索后仍无法排除另一湖区；不把玛尼堆当作唯一地标。"
+            "reason": "复看后可增加远岸多处小岛或浅滩、前景经石堆等比对点，但碑牌文字不可读，岸线没有可唯一识别的半岛。官方黄河源区资料包含扎陵湖、鄂陵湖和多处小湖，这一景观类型并不排他；尚不能用玛尼堆或暮色区分两湖，更不能确认机位为牛头碑。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.forestry.gov.cn/c/www/lcdt/521576.jhtml",
+                  "title": "国家林草局：寻找三江源的秋天（黄河源湖泊及牛头碑视景）",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/201801/W020190905497947574114.pdf",
+                  "title": "国家发改委：三江源国家公园规划（黄河源湖群）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -3640,7 +4067,19 @@
             "landmark": "",
             "captionZh": "青海行程·花卉近摄地点待核实",
             "evidence": [],
-            "reason": "黄色十字花与昆虫为近摄，背景完全虚化；画面不能确认西宁大通县，更不能确定某个油菜花景点。旧说明Datong County缺乏可见证据，建议暂去掉县名。"
+            "reason": "图中只有花、茎叶和蜜蜂，背景完全虚化。重新检索大通县油菜花报道只能证明大通有此类种植，不能证明照片来自大通或西宁；不能添加逊让乡、八里村或门源等更细地名。继续使用地点待核实，若要恢复县名需漫画前照片的定位信息或用户确认。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://paper.people.com.cn/zgcsb/pc/content/202508/25/content_30099403.html",
+                  "title": "人民日报《中国城市报》：大通逊让乡油菜花种植资料（只能说明候选存在）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ]
@@ -3760,7 +4199,24 @@
                 "title": "漓江兴坪段与九马画山资料（候选参考）"
               }
             ],
-            "reason": "已对照九马画山等漓江山体的网上照片。本图只含近景岩壁、植被和峰顶，缺少河流、完整峰群或题刻；不能可靠确认是九马画山，暂不以知名山名替代旧泛称。"
+            "reason": "本轮补查漓江景区官网九马画山介绍及桂林当地报道。图片确有近乎直立的黄灰色崖壁与连峰，但画山特有石纹、临江关系和山脚题刻均无法辨认；漫画化可能简化了纹理。因此不能仅因颜色与峰群相似就升级为九马画山，也没有另一个具名山体的充分证据。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.liriver.com.cn/mobile/article/zjlj.whlj.ljcs/51",
+                  "title": "桂林漓江景区官网：九马画山",
+                  "role": "candidate_reference_not_identity_proof"
+                },
+                {
+                  "url": "https://epaper.guilinlife.com/glwbpc/glwb/20260204/Articel0405001NR.htm",
+                  "title": "桂林晚报：九马画山五峰、石纹及题刻资料",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -4497,7 +4953,19 @@
             "landmark": "",
             "captionZh": "新疆行程·村落具体地点待核实",
             "evidence": [],
-            "reason": "绿色山坡、杨树与蓝顶村居缺少地名牌、独特山峰或地标建筑。检索南山板房沟、水西沟、白杨沟候选后无法唯一匹配；不能把一般乡村景观认定为上述任一景区，也尚不能独立证实当前乌鲁木齐分组。"
+            "reason": "重新看到村后大面积覆膜条田、林带与林山背景，可能帮助今后比对原照；但蓝顶、红顶民居和杨树不具唯一性。乌鲁木齐县官方名录列出板房沟、水西沟、东西白杨沟等多个候选地区，未找到匹配当前山脊与村落建筑格局的可靠照片，不把村落名称强行填上。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://www.wlmqx.gov.cn/wlmqx/c128673/202305/ebcf98c1234844d9a20ee44290a1b050.shtml",
+                  "title": "乌鲁木齐县政府：南山多处景区所在村名（候选名录）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         },
         {
@@ -4513,7 +4981,19 @@
             "landmark": "",
             "captionZh": "新疆行程·麦田具体地点待核实",
             "evidence": [],
-            "reason": "开阔金黄色农田与低山云层缺少唯一定位物；达坂城、昌吉江布拉克等候选不能凭麦田外观排除或确认。没有证据把地点改到昌吉，也不能独立证明属于乌鲁木齐。"
+            "reason": "本轮对照江布拉克天山麦海官方资料。照片有两根电线杆及远处连续低丘，没有雪山、栈道或景点牌；麦田类型符合多地农耕景观，不能将江布拉克这一搜索候选当作定位。仍无证据证明属乌鲁木齐，也不改归昌吉奇台。",
+            "reviewedAt": "2026-11-22",
+            "recheck110": {
+              "status": "unresolved",
+              "candidateOnly": true,
+              "references": [
+                {
+                  "url": "https://wlt.xinjiang.gov.cn/wlt/c112782/202208/485879adec234d0c948ec6ae14d89618.shtml",
+                  "title": "新疆文旅厅：江布拉克景区及天山麦海（候选参考）",
+                  "role": "candidate_reference_not_identity_proof"
+                }
+              ]
+            }
           }
         }
       ]
