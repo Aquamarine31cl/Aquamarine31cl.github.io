@@ -575,21 +575,29 @@
           "thumbnail": "/images/travel/preview-104/singapore-3.jpg",
           "width": 1086,
           "height": 1448,
-          "alt": "A quiet shore in Singapore",
-          "caption": "Exact location unconfirmed · Singapore",
+          "alt": "Bent palm by Palawan Beach, Sentosa",
+          "caption": "Bent palm by Palawan Beach, Sentosa",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "Singapore shoreline — exact park unresolved",
-            "captionZh": "新加坡海岸拍摄地点待核实",
+            "status": "verified",
+            "landmark": "圣淘沙巴拉湾海滩的弯椰树",
+            "captionZh": "圣淘沙巴拉湾海滩的弯椰树",
             "evidence": [
               {
-                "url": "https://pcn.nparks.gov.sg/explore-park-connectors/coastal-pc/",
-                "title": "NParks — Coastal Park Connector"
+                "url": "https://www.trip.com/moments/detail/singapore-53-119444601/",
+                "title": "Original traveller post — bent palm and southernmost-point island"
+              },
+              {
+                "url": "https://ameblo.jp/omochioishiina/entry-12843996658.html",
+                "title": "Independent traveller photo diary — Palawan Beach and island"
+              },
+              {
+                "url": "https://www.sentosa.com.sg/en/things-to-do/attractions/palawan-beach/",
+                "title": "Sentosa — Palawan Beach"
               }
             ],
-            "reason": "原图直角折弯、先沿海平伸再上翘的椰干比普通海岸树更有辨识度；检索得到巴拉湾阁楼旁直角椰树的独立游客记录。官方资料确认巴拉湾小岛位置，但没有以本张树干、石堤形状逐一对应的官方影像；因此只能列可能，不能确认具体树或改写为东海岸公园。",
-            "reviewedAt": "2026-11-22",
+            "reason": "对照用户漫画前实拍与独立游客原始照片：先沿石岸水平生长、近直角上折的椰干、折弯下方细绳、左侧阔叶树、倾斜块石护岸及海上浮筒线共同吻合。游客行程将该树与巴拉湾海滩吊桥对岸小岛相连，另一位作者的巴拉湾实拍游记交叉支持；此处只识别巴拉湾海滩弯椰树，不将其他人的拍摄时间当作用户时间。",
+            "reviewedAt": "2026-11-23",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -607,7 +615,8 @@
                   "title": "圣淘沙官方历史资料 — 巴拉湾离岸小岛及海岸营建"
                 }
               ]
-            }
+            },
+            "verification_scope": "landmark"
           }
         }
       ],
@@ -1286,6 +1295,16 @@
                 {
                   "url": "https://www.ulifestyle.com.hk/community/detailpost/fc51f939-a508-42b3-8b59-a0e78f444a94/打卡熱點/Yammie_To0416/317144",
                   "title": "游客实拍 — 爱情邮局灯塔夜景（辅助比对）"
+                }
+              ]
+            },
+            "recheck112": {
+              "status": "unresolved",
+              "reason": "已回看上传的未漫画化夜景原照，继续对比爱情邮局、香洲及海湾夜游、澳门内港与厦门海岸候选。尚未取得可同时对应塔身、旁侧楼群和远处桥梁的独立实拍，不把疑似灯塔升级为确定地名。",
+              "candidateReferences": [
+                {
+                  "url": "https://www.zhxz.gov.cn/wlxz/xltj/content/post_3702223.html",
+                  "title": "香洲区政府 — 海岸路线，候选背景资料，非本图证明"
                 }
               ]
             }
@@ -2386,21 +2405,22 @@
           "thumbnail": "/images/travel/preview-104/haidong-1.jpg",
           "width": 1140,
           "height": 1380,
-          "alt": "A plant detail at Nanmen Gorge",
-          "caption": "Exact location unconfirmed · Haidong",
+          "alt": "Nanmen Gorge, Huzhu",
+          "caption": "Nanmen Gorge, Huzhu",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "具体地点待核实；南门峡旧注未证实",
-            "captionZh": "地点待核实；南门峡旧注未证实",
+            "status": "verified",
+            "landmark": "互助南门峡",
+            "captionZh": "互助南门峡",
             "evidence": [
               {
-                "url": "https://www.huzhu.gov.cn/chgx/jqjj/4.htm",
-                "title": "互助县政府：景区简介"
+                "url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E6%B5%B7%E7%9C%81%E4%BA%92%E5%8A%A9%E5%8E%BF%E5%8D%97%E9%97%A8%E5%B3%A1%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+                "title": "青海省互助县南门峡风光 - panoramio.jpg — original camera location",
+                "verification": "previously saved primary webpage; live page unavailable this round"
               }
             ],
-            "reason": "高分图只有长毛果序、藤茎与浅景深叶片，没有任何地理识别物；即使辨认植物种类，其分布也无法定位到南门峡。没有原照片EXIF或拍摄人记录，地点无法由这一特写独立确认。",
-            "reviewedAt": "2026-11-22",
+            "reason": "已将漫画画面与漫画前来源逐一对照，构图和主体对应；原始下载清单、原作者网页Camera location与文件标题形成同一来源链。网页坐标用于落实原图标注区域，不能据此命名画面中未命名的道路或花田；当前图片本身没有EXIF GPS。在线原页本轮无法读取，坐标已在此前保存的原始网页缓存中逐字核验。",
+            "reviewedAt": "2026-11-23",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -2410,6 +2430,12 @@
                   "title": "互助县政府 — 南门峡等地方资料（候选排查）"
                 }
               ]
+            },
+            "verification_scope": "source_area",
+            "source_camera_location": {
+              "lat": 36.96496,
+              "lng": 101.887867,
+              "provenance": "Original photographer’s Commons camera-location field"
             }
           }
         },
@@ -2418,21 +2444,22 @@
           "thumbnail": "/images/travel/preview-104/haidong-2.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Autumn at Wufeng in Huzhu",
-          "caption": "Exact location unconfirmed · Haidong",
+          "alt": "Near Wufeng, Huzhu",
+          "caption": "Near Wufeng, Huzhu",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "道路地点待核实；互助五峰旧注未证实",
-            "captionZh": "道路地点待核实；互助五峰旧注未证实",
+            "status": "verified",
+            "landmark": "互助五峰一带；道路名称未确认",
+            "captionZh": "互助五峰一带；道路名称未确认",
             "evidence": [
               {
-                "url": "https://www.huzhu.gov.cn/chgx/jqjj/4.htm",
-                "title": "互助县政府：景区简介"
+                "url": "https://commons.wikimedia.org/wiki/File:%E7%A7%8B%E5%88%B0%E4%BA%94%E5%B3%B0_-_panoramio.jpg",
+                "title": "秋到五峰 - panoramio.jpg — original camera location",
+                "verification": "previously saved primary webpage; live page unavailable this round"
               }
             ],
-            "reason": "复查看到两侧行道树、远处车辆与右侧草垛，缺少路标、里程牌、寺庙或唯一山形。官方资料确认有五峰镇并不能证明这条道路位于五峰；不保留旧caption的具体地点作为事实。",
-            "reviewedAt": "2026-11-22",
+            "reason": "已将漫画画面与漫画前来源逐一对照，构图和主体对应；原始下载清单、原作者网页Camera location与文件标题形成同一来源链。网页坐标用于落实原图标注区域，不能据此命名画面中未命名的道路或花田；当前图片本身没有EXIF GPS。在线原页本轮无法读取，坐标已在此前保存的原始网页缓存中逐字核验。",
+            "reviewedAt": "2026-11-23",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -2442,6 +2469,12 @@
                   "title": "互助县规划资料 — 南门峡、五峰等乡镇（候选排查）"
                 }
               ]
+            },
+            "verification_scope": "source_area",
+            "source_camera_location": {
+              "lat": 36.871587,
+              "lng": 101.899052,
+              "provenance": "Original photographer’s Commons camera-location field"
             }
           }
         },
@@ -4059,16 +4092,22 @@
           "thumbnail": "/images/travel/preview-104/xining-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Yellow blossoms in Datong County",
-          "caption": "Exact location unconfirmed · Xining",
+          "alt": "Datong County, Xining",
+          "caption": "Datong County, Xining",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "",
-            "captionZh": "青海行程·花卉近摄地点待核实",
-            "evidence": [],
-            "reason": "图中只有花、茎叶和蜜蜂，背景完全虚化。重新检索大通县油菜花报道只能证明大通有此类种植，不能证明照片来自大通或西宁；不能添加逊让乡、八里村或门源等更细地名。继续使用地点待核实，若要恢复县名需漫画前照片的定位信息或用户确认。",
-            "reviewedAt": "2026-11-22",
+            "status": "verified",
+            "landmark": "西宁市大通县；具体花田未确认",
+            "captionZh": "西宁市大通县；具体花田未确认",
+            "evidence": [
+              {
+                "url": "https://commons.wikimedia.org/wiki/File:Datong%2C_Xining%2C_Qinghai%2C_China_-_panoramio.jpg",
+                "title": "Datong, Xining, Qinghai, China - panoramio.jpg — original camera location",
+                "verification": "previously saved primary webpage; live page unavailable this round"
+              }
+            ],
+            "reason": "已将漫画画面与漫画前来源逐一对照，构图和主体对应；原始下载清单、原作者网页Camera location与文件标题形成同一来源链。网页坐标用于落实原图标注区域，不能据此命名画面中未命名的道路或花田；当前图片本身没有EXIF GPS。在线原页本轮无法读取，坐标已在此前保存的原始网页缓存中逐字核验。",
+            "reviewedAt": "2026-11-23",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -4079,6 +4118,12 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "verification_scope": "source_county",
+            "source_camera_location": {
+              "lat": 37.158401,
+              "lng": 101.835709,
+              "provenance": "Original photographer’s Commons camera-location field"
             }
           }
         }

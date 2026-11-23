@@ -1,0 +1,20 @@
+/* Grade colors belong to award titles. Supporting text shares a quiet color. */
+html .home-page #honors {--award-national:#f2d399;--award-provincial:#83dbea;--award-university:#c4b4ed;--award-support:#bdb5cd;}
+html[data-theme=light] .home-page #honors {--award-national:#86520c;--award-provincial:#126978;--award-university:#6c4994;--award-support:#63576d;}
+html .home-page #honors :is([data-award-level="international-national"],[data-honor-group="international-national"],[data-honor-filter="international-national"],.honor-stat--international-national){--award-color:var(--award-national);}
+html .home-page #honors :is([data-award-level="provincial"],[data-honor-group="provincial"],[data-honor-filter="provincial"],.honor-stat--provincial){--award-color:var(--award-provincial);}
+html .home-page #honors :is([data-award-level="university"],[data-honor-group="university"],[data-honor-filter="university"],.honor-stat--university){--award-color:var(--award-university);}
+html .home-page #honors [data-award-level] :is(h4,h5) {color:var(--award-color)!important;}
+html .home-page #honors [data-award-level] :is(h4,h5) {line-height:1.55;font-weight:700;}
+html .home-page #honors .honor-group-heading h4,
+html .home-page #honors .honor-stat :is(.honor-stat-number,.honor-stat-label),
+html .home-page #honors [data-honor-filter]:not([data-honor-filter=all]) {color:var(--award-color)!important;-webkit-text-fill-color:currentColor;}
+html .home-page #honors [data-honor-filter]:not([data-honor-filter=all]) {background:transparent!important;}
+html .home-page #honors [data-honor-filter][aria-pressed=true]:not([data-honor-filter=all]) {border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor;}
+html .home-page #honors .honor-record {border-inline-start:0;}
+html .home-page #honors .honor-record h5 {font-size:1rem;}
+html .home-page #honors .honor-level {display:block;font-size:.8rem;line-height:1.65;margin-bottom:.4rem;opacity:1;}
+html .home-page #honors :is([data-award-level] h4,[data-award-level] h5,.honor-level,.honor-distinction,.honor-kind,.honor-group-heading h4,.honor-stat .cosmic-eyebrow,.honor-stat-number,.honor-stat-label){transition:none;}
+
+html .home-page #honors :is(.honor-level,.honor-distinction,.honor-kind,.honor-detail,.honor-date,.honor-record time,.honor-stat .cosmic-eyebrow,.honor-stat-subtitle,.honor-group-heading>span,.honors-count-note) {color:var(--award-support)!important;-webkit-text-fill-color:currentColor;transition:none;}
+html .home-page #honors .honor-distinction {font-weight:600;}
