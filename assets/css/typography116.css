@@ -1,0 +1,58 @@
+/* 116: keep the travel passport readable alongside the destination cards. */
+html #main .travel-journal--manga .travel-star-passport:not([hidden]) {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  margin-block: 1.25rem 1.75rem;
+  font-size: .95rem;
+  line-height: 1.65;
+}
+html #main .travel-journal--manga .travel-star-passport h4 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .01em;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+html #main .travel-journal--manga .travel-star-passport p {
+  max-width: 72ch;
+  margin: .65rem 0 0;
+  font-size: .95rem;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+  word-break: normal;
+  text-wrap: pretty;
+}
+html #main .travel-journal--manga .travel-star-passport [data-passport-progress] {
+  margin-top: .9rem;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+html #main .travel-journal--manga .travel-star-passport button {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 44px;
+  margin: .8rem 0 0;
+  padding: .6rem 1rem;
+  font-family: inherit;
+  font-size: .875rem;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+html #main .travel-journal--manga .travel-star-passport svg {
+  max-width: 100%;
+  margin-top: .8rem;
+}
+html #main .travel-journal--manga .travel-star-passport [data-passport-result] {
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+html #main .travel-journal--manga .travel-star-passport [data-passport-result]:empty {
+  display: none;
+}
