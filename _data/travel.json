@@ -2828,21 +2828,27 @@
           "thumbnail": "/images/travel/preview-104/xian-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Bronze fountain sculpture, anime illustration",
-          "caption": "Exact location unconfirmed · Xi’an",
+          "alt": "Huaqing Pool, Lintong · Yang Guifei bronze fountain",
+          "caption": "Huaqing Pool, Lintong · Yang Guifei bronze fountain",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "仕女铜雕喷泉；具体作品和地点待核实",
-            "captionZh": "仕女铜雕喷泉；具体地点待核实",
+            "status": "verified",
+            "landmark": "华清池·杨贵妃主题铜雕喷泉（正式作品名未确认）",
+            "captionZh": "临潼华清池·杨贵妃主题铜雕喷泉",
             "evidence": [
               {
-                "url": "https://qjxq.xa.gov.cn/zjqj/gyqj/tsqj/5df21c5c65cbd81235fc1faa.html",
-                "title": "西安曲江新区：曲江景观资料（候选排查）"
+                "url": "https://ameblo.jp/sisiza1949/entry-12876642783.html",
+                "title": "古代文化研究所：白居易：長恨歌（作者明确记述2024年8月24日访问华清池）",
+                "role": "first_person_travel_record_with_matching_photo"
+              },
+              {
+                "url": "https://stat.ameba.jp/user_images/20241125/11/sisiza1949/95/e6/j/o0641050015514064636.jpg?caw=800",
+                "title": "同游记原始配图：华清池铜雕喷泉",
+                "role": "visually_matched_same_sculpture"
               }
             ],
-            "reason": "重新核对完整图，并扩展到华清宫、大唐华清城春寒赐浴/霓裳羽衣/澡身浴德广场。画中是单名站立女性、脚边器物、圆柱周围多名侍女及双层圆盆；已找到的贵妃出浴汉白玉像和玄宗贵妃双人群像均不足以对应这个组合。不能将相似的唐风题材写成已确认的华清宫或大唐芙蓉园。图本身已漫画化，细节也可能经过重绘。",
-            "reviewedAt": "2026-11-22",
+            "reason": "找到原作者实地游记配图，并下载后使用view_image逐部件与用户原照比对。不是仅因题材是杨贵妃而判断：顶部女子发髻、双手拢衣姿势、左侧长颈鸟及浴具、环形台座上的四名侍女与各自持物、交错衣褶、上缘莲瓣、低位莲纹圆形水池，以及后方白柱黄栏和左侧红黄色广场灯均吻合。同一座雕塑可以确认；不将其混写为园内另一座白色汉白玉《贵妃出浴》雕像。",
+            "reviewedAt": "2026-11-25",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -2858,7 +2864,9 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
-            }
+            },
+            "verification_scope": "landmark",
+            "remainingUnknown": "尚无雕塑铭牌或景区作品目录证明正式名称、作者、落成年份或精确广场名称；本次只确认华清池的这座铜雕喷泉。"
           }
         }
       ],
@@ -3119,21 +3127,37 @@
           "thumbnail": "/images/travel/preview-104/harbin-1.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Harbin street lights after dark",
-          "caption": "Exact location unconfirmed · Harbin",
+          "alt": "Harbin · balcony concert, building unconfirmed",
+          "caption": "Harbin · balcony concert, building unconfirmed",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "中国工商银行建筑；支行与地址待核实",
-            "captionZh": "中国工商银行建筑；支行与地址待核实",
+            "landmark": "具体阳台演出场地待核实；马迭尔阳台为候选，不能确认银行支行",
+            "captionZh": "哈尔滨·阳台音乐演出（具体建筑待核实）",
             "evidence": [
               {
-                "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/CN/2023/heilongjiang_branches.pdf",
-                "title": "中国工商银行：黑龙江分行网点名录"
+                "url": "https://hlj.cri.cn/n/20220705/9b0b86c5-a218-4fbf-cda2-7d06878b4dbd.html",
+                "title": "国际在线：浪漫回归 马迭尔阳台音乐7月4日启幕（原始报道实拍）",
+                "role": "candidate_photo_not_identity_proof"
+              },
+              {
+                "url": "https://p2.cri.cn/M00/5F/3C/rBABDGLDslyAPAozAAAAAAAAAAA965.7952x5304.750x501.jpg",
+                "title": "国际在线原始配图：马迭尔阳台音乐舞台",
+                "role": "visually_compared_but_not_uniquely_matched"
+              },
+              {
+                "url": "https://www.madieer.cn/index.php?lanmu=3&p=news_list",
+                "title": "马迭尔集团官方：2024年马迭尔阳台音乐冠名及联名冰棍活动招商公示",
+                "role": "supports_commercial_naming_possibility_not_building_identity"
+              },
+              {
+                "url": "https://www.qianlima.com/bid-615873459.html",
+                "title": "工商银行哈尔滨分行马迭尔阳台户外广告发布项目信息披露（第三方收录）",
+                "role": "secondary_clue_only_not_final_identity_proof"
               }
             ],
-            "reason": "新一轮按阳台音乐会而不是只按银行网点检索。官方与记者资料表明中央大街有多处阳台演出，不能由“阳台演出”直接认定马迭尔宾馆某个房间。漫画中工行字样、顶部圆窗弧形山花及阳台栏柱尚未找到同栋建筑的可靠匹配；银行名录只有地址，不能证明画中是中央大街218号。招牌也需有漫画前照片才可确认是否被重绘。",
-            "reviewedAt": "2026-11-22",
+            "reason": "原照能看见两位弦乐演奏者、绿帘、花卉框架、上方圆窗与弧形山花，以及中国工商银行字样后被树遮挡的“之…”文字。国际在线2022年马迭尔阳台原始报道配图已下载并实际查看，绿帘与花框相似，但该图的阳台石栏、后方矩形窗列无法与用户原照上方山花和整面立面建立唯一对应。只能作为候选，不能凭舞台装饰相似或工商银行字样升级。",
+            "reviewedAt": "2026-11-25",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -3149,7 +3173,9 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
-            }
+            },
+            "verification_scope": "unresolved",
+            "remainingUnknown": "具体建筑、营业单位、阳台点位、街道门牌及原照拍摄日期均未坐实。工商银行字样可能为演出冠名/广告，不能据此认定为银行支行建筑。"
           }
         },
         {
