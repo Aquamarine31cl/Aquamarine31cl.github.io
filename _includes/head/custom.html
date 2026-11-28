@@ -80,3 +80,9 @@
 
 <link rel="stylesheet" href="{{ '/assets/css/stability110.css' | relative_url }}?v=110">
 {% if page.travel_maps %}<link rel="stylesheet" href="{{ '/assets/css/typography116.css' | relative_url }}?v=116">{% endif %}
+<style>
+/* Reserve the menu geometry until its immediate inline measurement finishes. */
+html.js #site-nav:not([data-nav-ready]) .visible-links>li:not(.persist),
+html.js #site-nav:not([data-nav-ready])>button {visibility:hidden;}
+#site-nav #theme-icon {display:inline-block;min-width:1em;text-align:center;}
+</style>

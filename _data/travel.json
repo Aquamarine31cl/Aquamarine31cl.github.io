@@ -2754,7 +2754,7 @@
           "style": "manga",
           "location_check": {
             "status": "probable",
-            "landmark": "可能为果子沟松树头；行政归属需复核",
+            "landmark": "可能为果子沟—松树头周边；拍摄点及行政归属未确认",
             "captionZh": "可能为果子沟松树头；行政归属待复核",
             "evidence": [
               {
@@ -2762,7 +2762,8 @@
                 "title": "霍城县政府：果赛景区松树头项目"
               }
             ],
-            "reason": "草坡、针叶林与山路地貌符合果子沟—松树头候选，但未见果子沟大桥等独有标志。若确为该候选，其所在地属伊犁霍城县；不能直接把博州标签认定为已核实。"
+            "reason": "草坡、针叶林与连续弯道使果子沟—松树头周边成为候选，但尚未找到同一山脊和弯道组合的原摄影。相关牧道报道仅能证明区域内存在这种地貌，不能据此定位本图。松树头与果子沟周边名称范围不宜混为同一行政点，未获拍摄点证据前保留博尔塔拉原分组，不直接改归霍城。",
+            "reviewedAt": "2026-11-27"
           }
         }
       ],
@@ -4536,24 +4537,26 @@
           "thumbnail": "/images/travel/preview-104/sanming-1.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "The castanopsis forest in Sanyuan",
-          "caption": "Possibly Sanyuan National Forest Park · Castanopsis scenic area",
+          "alt": "Castanopsis kawakamii Scenic Area, Sanyuan National Forest Park",
+          "caption": "Castanopsis kawakamii Scenic Area, Sanyuan National Forest Park",
           "style": "manga",
           "location_check": {
-            "status": "probable",
-            "landmark": "可能为三元国家森林公园格氏栲景区入口",
-            "captionZh": "可能为三元国家森林公园·格氏栲景区入口",
+            "status": "verified",
+            "landmark": "Castanopsis kawakamii Scenic Area, Sanyuan National Forest Park",
+            "captionZh": "三元国家森林公园格氏栲景区",
             "evidence": [
               {
-                "url": "https://commons.wikimedia.org/wiki/File:三元森林公园格氏栲景区_-_Castanopsis_kawakamii_Park_of_Sanyuan_Forest_Park_-_2016.08_-_panoramio.jpg",
-                "title": "原始摄影记录：三元森林公园格氏栲景区"
-              },
-              {
-                "url": "https://lyj.fujian.gov.cn/bmsjk/slgy/202012/t20201211_5480574.htm",
-                "title": "福建省林业局：福建三元国家森林公园"
+                "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%85%83%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E6%A0%BC%E6%B0%8F%E6%A0%B2%E6%99%AF%E5%8C%BA_-_Castanopsis_kawakamii_Park_of_Sanyuan_Forest_Park_-_2016.08_-_panoramio.jpg",
+                "title": "原摄影页：三元国家森林公园格氏栲景区（含摄影坐标）"
               }
             ],
-            "reason": "石刻、右侧登山石阶和林间桥可见，但漫画石刻字形无法完整可靠辨读。原替换图记录指向格氏栲景区，林业局确认该景区存在；未取得可直接逐部件比对的原摄影页面，保留可能。"
+            "reason": "原摄影页明确给出格氏栲景区及坐标；已将原摄影与当前漫画逐部件比对，入口石刻、右侧台阶、白栏桥和跌水结构相符。确认至景区，不为入口建筑编造正式门点名称。",
+            "verification_scope": "scenic_area",
+            "reviewedAt": "2026-11-27",
+            "source_position": {
+              "lat": 26.171167,
+              "lng": 117.461833
+            }
           }
         },
         {
@@ -4586,24 +4589,26 @@
           "thumbnail": "/images/travel/preview-104/sanming-3.jpg",
           "width": 1502,
           "height": 1047,
-          "alt": "Miaoyuan Mountain Country Park",
-          "caption": "Possibly Miaoyuan Mountain Country Park · service building",
+          "alt": "Miaoyuan Mountain Country Park, Sanming",
+          "caption": "Miaoyuan Mountain Country Park, Sanming",
           "style": "manga",
           "location_check": {
-            "status": "probable",
-            "landmark": "可能为妙元山郊野公园服务建筑",
-            "captionZh": "可能为妙元山郊野公园·服务建筑",
+            "status": "verified",
+            "landmark": "Miaoyuan Mountain Country Park, Sanming",
+            "captionZh": "三明妙元山郊野公园",
             "evidence": [
               {
-                "url": "https://commons.wikimedia.org/wiki/File:妙元山郊野公园_-_Miaoyuan_Mountain_County_Park_-_2016.08_-_panoramio.jpg",
-                "title": "原始摄影记录：妙元山郊野公园"
-              },
-              {
-                "url": "https://lyj.fujian.gov.cn/bmsjk/slgy/202012/t20201211_5480574.htm",
-                "title": "福建省林业局：文笔山健身休闲区含妙元山景区"
+                "url": "https://commons.wikimedia.org/wiki/File:%E5%A6%99%E5%85%83%E5%B1%B1%E9%83%8A%E9%87%8E%E5%85%AC%E5%9B%AD_-_Miaoyuan_Mountain_County_Park_-_2016.08_-_panoramio.jpg",
+                "title": "原摄影页：三明妙元山郊野公园（含摄影坐标）"
               }
             ],
-            "reason": "单层红顶服务建筑、外部石墩及门楣牌可见，但漫画中的牌匾无法完整辨认。原替换摄影名为妙元山郊野公园，官方林业资料将妙元山列入三元森林公园；暂不能确认建筑正式名称。"
+            "reason": "原摄影页明确给出妙元山郊野公园及坐标；原摄影与漫画中红顶单层建筑、石墩、右侧山脊和弯曲道路位置相符。确认公园，不将服务建筑认作有正式名称的景点。",
+            "verification_scope": "park",
+            "reviewedAt": "2026-11-27",
+            "source_position": {
+              "lat": 26.232401,
+              "lng": 117.616472
+            }
           }
         }
       ]
@@ -4630,24 +4635,30 @@
           "thumbnail": "/images/travel/preview-104/aba-1.jpg",
           "width": 1536,
           "height": 1024,
-          "alt": "Spring lake reflections and submerged trunks in Jiuzhaigou, illustrated",
-          "caption": "Jiuzhaigou · exact lake unconfirmed",
+          "alt": "Rhinoceros Lake, Jiuzhaigou",
+          "caption": "Rhinoceros Lake, Jiuzhaigou",
           "style": "manga",
           "location_check": {
-            "status": "probable",
-            "landmark": "九寨沟景区（具体海子待核实）",
-            "captionZh": "九寨沟·具体海子待核实",
+            "status": "verified",
+            "landmark": "Rhinoceros Lake, Jiuzhaigou",
+            "captionZh": "九寨沟犀牛海",
             "evidence": [
               {
                 "url": "https://commons.wikimedia.org/wiki/File:Reflexion_of_underwater_trunks_and_mixed_forest_vegetation_(Jiuzhaigou_Valley_UNESCO-MAB_Biosphere_Reserve_with_WDPA_ID_145572).jpg",
-                "title": "原始摄影：九寨沟水下树干与林地倒影"
+                "title": "原摄影页：九寨沟犀牛海（含摄影坐标）"
               },
               {
-                "url": "https://www.jiuzhai.com/about/scenic-spot",
-                "title": "九寨沟官方：五花海及其他海子资料"
+                "url": "https://jlakes.alljournals.cn/hpkx/article/html/20210618",
+                "title": "湖泊科学2021：九寨沟研究湖泊表1坐标"
               }
             ],
-            "reason": "透明湖水与长沉木能对应九寨沟原替换摄影，但原始文件仅标九寨沟保护区，未写具体海子。五花海官方介绍也有沉木，然而沉木不是五花海独有标志，不能据此坐实五花海；不新增季节或年份推断。"
+            "reason": "原摄影页归类Rhino Lake，摄影GPS为33.191028,103.891750。与《湖泊科学》2021研究表1的犀牛海坐标33°11′12″N,103°53′32″E比较，摄影点在其北段岸边范围；同表五花海坐标位于另一湖区。基于摄影定位与研究资料确认犀牛海，不推断具体栈道机位。",
+            "verification_scope": "landmark",
+            "reviewedAt": "2026-11-27",
+            "source_position": {
+              "lat": 33.191028,
+              "lng": 103.89175
+            }
           }
         },
         {
@@ -5219,7 +5230,7 @@
     },
     {
       "asset": "三明_1",
-      "place": "The castanopsis forest in Sanyuan",
+      "place": "Castanopsis kawakamii Scenic Area, Sanyuan National Forest Park",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%85%83%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E6%A0%BC%E6%B0%8F%E6%A0%B2%E6%99%AF%E5%8C%BA_-_Castanopsis_kawakamii_Park_of_Sanyuan_Forest_Park_-_2016.08_-_panoramio.jpg",
       "title": "File:三元森林公园格氏栲景区 - Castanopsis kawakamii Park of Sanyuan Forest Park - 2016.08 - panoramio.jpg",
       "author": "rheins",
@@ -5245,7 +5256,7 @@
     },
     {
       "asset": "三明_3",
-      "place": "Miaoyuan Mountain Country Park",
+      "place": "Miaoyuan Mountain Country Park, Sanming",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A6%99%E5%85%83%E5%B1%B1%E9%83%8A%E9%87%8E%E5%85%AC%E5%9B%AD_-_Miaoyuan_Mountain_County_Park_-_2016.08_-_panoramio.jpg",
       "title": "File:妙元山郊野公园 - Miaoyuan Mountain County Park - 2016.08 - panoramio.jpg",
       "author": "rheins",
@@ -5258,7 +5269,7 @@
     },
     {
       "asset": "阿坝_1",
-      "place": "Jiuzhaigou · spring reflections and submerged trunks",
+      "place": "Rhinoceros Lake, Jiuzhaigou",
       "source": "https://commons.wikimedia.org/wiki/File:Reflexion_of_underwater_trunks_and_mixed_forest_vegetation_(Jiuzhaigou_Valley_UNESCO-MAB_Biosphere_Reserve_with_WDPA_ID_145572).jpg",
       "title": "File:Reflexion of underwater trunks and mixed forest vegetation (Jiuzhaigou Valley UNESCO-MAB Biosphere Reserve with WDPA ID 145572).jpg",
       "author": "Toni Wöhrl",

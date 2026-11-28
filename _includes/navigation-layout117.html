@@ -1,0 +1,63 @@
+<script>
+/* Measure before first paint; keep the menu independent of the main bundle. */
+(() => {
+  const nav = document.getElementById('site-nav');
+  if (!nav || window.aquamarineNavigation) return;
+  const button = nav.querySelector(':scope > button');
+  const visible = nav.querySelector('.visible-links');
+  const hidden = nav.querySelector('.hidden-links');
+  const tail = visible.querySelector('.persist.tail');
+  const items = [...visible.children, ...hidden.children].filter(item => !item.classList.contains('persist'));
+  let scheduled = 0;
+  const close = () => {
+    hidden.classList.add('hidden');
+    button.classList.remove('close');
+    button.setAttribute('aria-expanded', 'false');
+  };
+  function measure() {
+    scheduled = 0;
+    const open = !hidden.classList.contains('hidden');
+    const focused = document.activeElement;
+    items.forEach(item => visible.insertBefore(item, tail));
+    button.classList.add('hidden');
+    if (visible.getBoundingClientRect().width > nav.clientWidth) {
+      button.classList.remove('hidden');
+      const space = nav.clientWidth - button.offsetWidth - 12;
+      for (let i = items.length - 1; i >= 0 && visible.getBoundingClientRect().width > space; i--) hidden.prepend(items[i]);
+    }
+    if (hidden.children.length) {
+      button.classList.remove('hidden');
+      hidden.classList.toggle('hidden', !open);
+      button.classList.toggle('close', open);
+      button.setAttribute('aria-expanded', String(open));
+    } else {
+      button.classList.add('hidden');
+      close();
+    }
+    const height = nav.closest('.masthead').offsetHeight;
+    document.body.style.paddingTop = height + 'px';
+    const profileButton = document.querySelector('.author__urls-wrapper button');
+    document.querySelectorAll('.sidebar').forEach(sidebar => sidebar.style.paddingTop = profileButton?.getClientRects().length ? '' : height + 'px');
+    nav.setAttribute('data-nav-ready', '');
+    if (focused && hidden.contains(focused) && hidden.classList.contains('hidden')) button.focus();
+  }
+  function refresh() {
+    if (!scheduled) scheduled = requestAnimationFrame(measure);
+  }
+  button.addEventListener('click', () => {
+    const open = hidden.classList.contains('hidden');
+    hidden.classList.toggle('hidden', !open);
+    button.classList.toggle('close', open);
+    button.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); button.focus(); } });
+  document.addEventListener('click', event => { if (!nav.contains(event.target)) close(); });
+  addEventListener('resize', refresh, { passive: true });
+  screen.orientation?.addEventListener?.('change', refresh);
+  if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(nav);
+  document.fonts?.ready.then(refresh);
+  document.addEventListener('DOMContentLoaded', refresh, { once: true });
+  window.aquamarineNavigation = { refresh };
+  measure();
+})();
+</script>
