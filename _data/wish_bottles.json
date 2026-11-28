@@ -2,17 +2,17 @@
   "bottles": [
     {
       "id": "expected",
-      "label": "Expected Awards",
-      "value": 205306,
-      "capacity": 213306,
-      "liquid_y": 44
+      "label": "Total Assets",
+      "value": 178024.43,
+      "capacity": 222024.43,
+      "liquid_y": 82.6
     },
     {
       "id": "held",
-      "label": "Held Funds",
-      "value": 136170,
-      "capacity": 180000,
-      "liquid_y": 86.4
+      "label": "Expected Compensation",
+      "value": 92624.43,
+      "capacity": 136624.43,
+      "liquid_y": 91.2
     }
   ]
 }

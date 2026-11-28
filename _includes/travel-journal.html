@@ -28,18 +28,6 @@
 {% endfor %}</div>
 {% if site.data.travel.pending_places.size > 0 %}<aside class="travel-journal-empty"><div><h4>Visits Awaiting a Location Detail</h4><ul>{% for place in site.data.travel.pending_places %}<li><strong>{{ place.name | escape }}</strong> — {{ place.note | escape }}</li>{% endfor %}</ul></div></aside>{% endif %}
 
-<details class="travel-image-credits">
-  <summary>Image credits</summary>
-  <ul>
-    {% for credit in site.data.travel.illustration_credits %}
-    <li><a href="{{ credit.source | escape }}" rel="noopener noreferrer" target="_blank">{{ credit.place | escape }}</a> · {{ credit.author | escape }} · <a href="{{ credit.license_url | escape }}" rel="noopener noreferrer" target="_blank">{{ credit.license | escape }}</a>{% if credit.note %} · {{ credit.note | escape }}{% endif %}</li>
-    {% endfor %}
-  </ul>
-  <p class="travel-credit-note">Anime adaptations with color and framing adjustments. Use all photos for free. </p>
-  {% for note in site.data.travel.image_credit_notes %}
-  <p class="travel-credit-note">{{ note | escape }}</p>
-  {% endfor %}
-</details>
 <p class="travel-photo-note">Some illustrations are based on older, lower-resolution travel photos.</p></section>
 
 
