@@ -8,7 +8,9 @@
   const tr=(en,zh)=>lang==='en'?en:zh;
   const monthName=(n,mode=lang)=>mode==='en'?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][n-1]:n+'月';
   function localized(o,field){const value=o?.[field+'_'+lang];if(value)return value;const legacy=o?.[field]||'';return lang==='en'&&/[\u3400-\u9fff]/.test(legacy)?'English translation pending.':legacy;}
-  const axis=id=>({joy:tr('Mood','心情'),energy:tr('Energy','精力'),calm:tr('Calm','平静'),focus:tr('Focus','专注'),connection:tr('Connection','联结'),fulfillment:tr('Fulfillment','充实')})[id];
+  const axisMeta={joy:{en:'Mood',zh:'心情',tone:'positive'},energy:{en:'Energy',zh:'精力',tone:'positive'},calm:{en:'Calm',zh:'平静',tone:'positive'},focus:{en:'Focus',zh:'专注',tone:'positive'},connection:{en:'Connection',zh:'联结',tone:'positive'},fulfillment:{en:'Fulfillment',zh:'充实',tone:'positive'},stress:{en:'Stress',zh:'压力',tone:'negative'},anxiety:{en:'Anxiety',zh:'焦虑',tone:'negative'},uncertainty:{en:'Uncertainty',zh:'不确定',tone:'negative'}};
+  const axis=id=>axisMeta[id]?.[lang]||id;
+  const axisTone=id=>axisMeta[id]?.tone||'positive';
   function applyLanguage(){
     document.querySelector('.journal-page').lang=lang==='en'?'en':'zh-Hans';const loadingStatus=app.querySelector('.journal-loading [role=status]');if(loadingStatus)loadingStatus.textContent=tr('Opening your journal…','正在打开手记…');
     document.querySelectorAll('[data-journal-en]').forEach(e=>{const text=e.dataset[lang==='en'?'journalEn':'journalZh'];if(e.textContent!==text)e.textContent=text;});
@@ -19,7 +21,9 @@
   }
 
   const textEncoder=new TextEncoder(),textDecoder=new TextDecoder();
-  const dimensions=[['joy'],['energy'],['calm'],['focus'],['connection'],['fulfillment']];
+  const baseDimensions=[['joy'],['energy'],['calm'],['focus'],['connection'],['fulfillment']];
+  const optionalDimensions=[['stress'],['anxiety'],['uncertainty']];
+  const dimensionsFor=analysis=>{const scores=analysis?.scores||{};return [...baseDimensions,...optionalDimensions.filter(([id])=>Number.isFinite(scores[id]))];};
   const bins=[[1],[2],[3,4],[5],[6],[7,8],[9],[10],[11,12]];
   let data=null,key=null,envelope=null,generation=0,yearIndex=0,monthNumber=11,tab='monthly',returnFocus=null;
   const images=new Map(),urls=new Set();
@@ -85,14 +89,28 @@
     const details=node('div','journal-details'),note=node('article','journal-note');note.append(node('h3','',tr("Monthly notes","这一月的文字")),node('p',localized(m,'note')?'':'journal-empty',localized(m,'note')||tr("Add photographs, moments and thoughts when you are ready.","照片、发生过的事，和当时的想法，都可以慢慢补上。")));details.append(note,radar(m.analysis));app.append(details);
   }
   function radar(analysis){
-    const section=node('section','journal-mood');section.append(node('h3','',tr("Mood & state","心情与状态")));
-    const valid=analysis?.status==='reviewed'&&dimensions.every(([id])=>Number.isFinite(analysis.scores?.[id])&&analysis.scores[id]>=1&&analysis.scores[id]<=5);
-    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 280 260');svg.setAttribute('class','journal-radar');svg.setAttribute('role','img');svg.setAttribute('aria-label',valid?tr("Monthly mood and state radar: six dimensions, scored out of five.","当月心情与状态雷达图，六个维度，满分五分"):tr("Mood and state radar, awaiting a monthly entry.","心情与状态雷达图，等待月度记录分析"));
-    const point=(i,r)=>[140+Math.cos(-Math.PI/2+i*Math.PI/3)*r,128+Math.sin(-Math.PI/2+i*Math.PI/3)*r];
-    const polygon=(r,cls)=>{const p=document.createElementNS(svg.namespaceURI,'polygon');p.setAttribute('points',dimensions.map((d,i)=>point(i,typeof r==='number'?r:r[i]).join(',')).join(' '));p.setAttribute('class',cls);svg.append(p);};
-    for(let ring=1;ring<=5;ring++)polygon(ring*16,'radar-grid');for(let i=0;i<6;i++){const line=document.createElementNS(svg.namespaceURI,'line'),[x,y]=point(i,80);line.setAttribute('x1','140');line.setAttribute('y1','128');line.setAttribute('x2',x);line.setAttribute('y2',y);line.setAttribute('class','radar-grid');svg.append(line);const label=document.createElementNS(svg.namespaceURI,'text'),[lx,ly]=point(i,107);label.setAttribute('x',lx);label.setAttribute('y',ly+5);label.setAttribute('text-anchor','middle');label.textContent=axis(dimensions[i][0]);svg.append(label);}if(valid)polygon(dimensions.map(([id])=>analysis.scores[id]*16),'radar-fill');section.append(svg);
-    const values=node('dl');for(const[id,title]of dimensions){const item=node('div');item.append(node('dt','',axis(id)),node('dd','',valid?analysis.scores[id]+' / 5':tr("Not reviewed","待整理")));values.append(item);}section.append(values,node('p',valid?'':'journal-empty',valid?(localized(analysis,'summary')||tr("This month’s reflection is ready.","这一月的状态已整理。")):tr("Add your entry before reflecting on this month’s mood and state.","等故事写下，再回看这一月的心情与状态。")));
-    const translatedEvidence=analysis?.['evidence_'+lang];const evidenceItems=translatedEvidence?.length?translatedEvidence:analysis?.evidence||[];if(valid&&evidenceItems.length){const evidence=node('details','journal-evidence');evidence.append(node('summary','',tr("Basis for this reflection","整理依据")));const list=node('ul');evidenceItems.forEach(t=>list.append(node('li','',lang==='en'&&/[\u3400-\u9fff]/.test(String(t))?'English translation pending.':String(t))));evidence.append(list);section.append(evidence);}return section;
+    const dims=dimensionsFor(analysis),count=dims.length;
+    const section=node('section','journal-mood');section.dataset.radarMode='interactive';
+    section.append(node('h3','',tr("Mood & state","心情与状态")));
+    const valid=analysis?.status==='reviewed'&&dims.every(([id])=>Number.isFinite(analysis.scores?.[id])&&analysis.scores[id]>=1&&analysis.scores[id]<=5);
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 280 260');svg.setAttribute('class','journal-radar');svg.setAttribute('data-radar-chart','');svg.setAttribute('tabindex','0');svg.setAttribute('role','img');svg.setAttribute('aria-label',valid?tr('Monthly mood and state radar: '+count+' dimensions, scored out of five.','当月心情与状态雷达图，'+count+' 个维度，满分五分'):tr('Mood and state radar, awaiting a monthly entry.','心情与状态雷达图，等待月度记录分析'));
+    const point=(i,r)=>[140+Math.cos(-Math.PI/2+i*Math.PI*2/count)*r,128+Math.sin(-Math.PI/2+i*Math.PI*2/count)*r];
+    const polygon=(r,cls)=>{const p=document.createElementNS(svg.namespaceURI,'polygon');p.setAttribute('points',dims.map((d,i)=>point(i,typeof r==='number'?r:r[i]).join(',')).join(' '));p.setAttribute('class',cls);svg.append(p);return p;};
+    for(let ring=1;ring<=5;ring++)polygon(ring*16,'radar-grid');
+    for(let i=0;i<count;i++){
+      const id=dims[i][0],line=document.createElementNS(svg.namespaceURI,'line'),[x,y]=point(i,80);line.setAttribute('x1','140');line.setAttribute('y1','128');line.setAttribute('x2',x);line.setAttribute('y2',y);line.setAttribute('class','radar-grid');line.dataset.radarAxis=id;line.dataset.radarTone=axisTone(id);svg.append(line);
+      const label=document.createElementNS(svg.namespaceURI,'text'),[lx,ly]=point(i,107);label.setAttribute('x',lx);label.setAttribute('y',ly+5);label.setAttribute('text-anchor','middle');label.setAttribute('tabindex','-1');label.dataset.radarLabel=id;label.dataset.radarTone=axisTone(id);label.textContent=axis(id);svg.append(label);
+    }
+    if(valid){const fill=polygon(dims.map(([id])=>analysis.scores[id]*16),'radar-fill');fill.dataset.radarFill='';dims.forEach(([id],i)=>{const dot=document.createElementNS(svg.namespaceURI,'circle'),[x,y]=point(i,analysis.scores[id]*16);dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r','3.2');dot.setAttribute('class','radar-point');dot.dataset.radarPoint=id;dot.dataset.radarTone=axisTone(id);svg.append(dot);});}
+    section.append(svg);
+    const controls=node('div','journal-radar-controls');controls.setAttribute('role','toolbar');controls.setAttribute('aria-label',tr('Inspect a dimension','查看一个维度'));
+    const detail=node('p','journal-radar-detail',tr('Select a dimension to inspect it.','选择一个维度查看细节。'));detail.setAttribute('role','status');detail.setAttribute('aria-live','polite');
+    const values=node('dl');
+    for(const[id]of dims){const item=node('div');item.dataset.radarId=id;item.dataset.radarTone=axisTone(id);const button=node('button','journal-radar-control',axis(id));button.type='button';button.dataset.radarControl=id;button.setAttribute('aria-pressed','false');controls.append(button);const dd=node('dd','',valid?analysis.scores[id]+' / 5':tr('Not reviewed','待整理'));dd.dataset.radarScore=id;item.append(node('dt','',axis(id)),dd);values.append(item);}
+    section.append(controls,detail,values);
+    if(dims.some(([id])=>axisTone(id)==='negative'))section.append(node('p','journal-radar-polarity',tr('Higher scores show stronger intensity. For Stress, Anxiety and Uncertainty, a higher score means a heavier load, not a better state.','分数表示强度；压力、焦虑和不确定性分数越高，代表负荷越强，不代表状态更好。')));
+    section.append(node('p',valid?'':'journal-empty',valid?(localized(analysis,'summary')||tr("This month’s reflection is ready.","这一月的状态已整理。")):tr('Add your entry before reflecting on this month’s mood and state.','等故事写下，再回看这一月的心情与状态。')));
+    const translatedEvidence=analysis?.['evidence_'+lang],evidenceItems=translatedEvidence?.length?translatedEvidence:analysis?.evidence||[];if(valid&&evidenceItems.length){const evidence=node('details','journal-evidence');evidence.append(node('summary','',tr("Basis for this reflection","整理依据")));const list=node('ul');evidenceItems.forEach(t=>list.append(node('li','',lang==='en'&&/[\u3400-\u9fff]/.test(String(t))?'English translation pending.':String(t))));evidence.append(list);section.append(evidence);}return section;
   }
   function representative(m){return m.photos[m.highlight||0]?.src?m.photos[m.highlight||0]:m.photos.find(p=>p.src)||m.photos[0];}
   function renderAnnual(){

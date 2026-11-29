@@ -113,3 +113,41 @@ html .journal-page .journal-photo-face span {padding:.5rem;text-align:center;lin
 }
 
 .journal-months.journal-months-partial {grid-template-columns:repeat(var(--journal-month-count),minmax(0,1fr));}
+
+/* Interactive mood radar: inspect one dimension without turning the chart into a static image. */
+.journal-radar { color: var(--journal-text, #f1eef8); }
+.journal-radar [data-radar-label],
+.journal-radar [data-radar-axis],
+.journal-radar [data-radar-point] { transition: fill 160ms ease, stroke 160ms ease, opacity 160ms ease, r 160ms ease, transform 160ms ease; }
+.journal-radar [data-radar-label] { cursor: pointer; outline: none; }
+.journal-radar [data-radar-axis] { opacity: .72; }
+.journal-radar [data-radar-point] { fill: #f5fbff; stroke: #8bdce5; stroke-width: 1.5; cursor: pointer; }
+.journal-radar [data-radar-tone="negative"] { stroke: #e4a9bd; }
+.journal-radar [data-radar-label].is-active { fill: #8bdce5; font-weight: 700; }
+.journal-radar [data-radar-label][data-radar-tone="negative"].is-active { fill: #efb3c8; }
+.journal-radar [data-radar-axis].is-active { opacity: 1; stroke: #8bdce5; stroke-width: 2.5; }
+.journal-radar [data-radar-axis][data-radar-tone="negative"].is-active { stroke: #efb3c8; }
+.journal-radar [data-radar-point].is-active { r: 5.5; fill: #fff; stroke-width: 2.5; }
+.journal-radar.is-pulsing .radar-fill { animation: journal-radar-pulse 420ms ease-out; }
+.journal-radar-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .5rem auto .7rem; }
+html .journal-page .journal-radar-control { min-height: 36px; padding: .35rem .65rem; border: 1px solid var(--journal-line); border-radius: 999px; color: inherit; background: #9e8acb12; cursor: pointer; font: inherit; font-size: .78rem; line-height: 1.2; }
+html .journal-page .journal-radar-control:hover,
+html .journal-page .journal-radar-control:focus-visible,
+html .journal-page .journal-radar-control.is-active { border-color: #8bdce5; background: #6b9abb32; outline: none; }
+html .journal-page .journal-radar-control[data-radar-control="stress"],
+html .journal-page .journal-radar-control[data-radar-control="anxiety"],
+html .journal-page .journal-radar-control[data-radar-control="uncertainty"] { border-color: #e4a9bd70; }
+html .journal-page .journal-radar-control[data-radar-control="stress"]:hover,
+html .journal-page .journal-radar-control[data-radar-control="stress"]:focus-visible,
+html .journal-page .journal-radar-control[data-radar-control="stress"][aria-pressed="true"],
+html .journal-page .journal-radar-control[data-radar-control="anxiety"]:hover,
+html .journal-page .journal-radar-control[data-radar-control="anxiety"]:focus-visible,
+html .journal-page .journal-radar-control[data-radar-control="anxiety"][aria-pressed="true"],
+html .journal-page .journal-radar-control[data-radar-control="uncertainty"]:hover,
+html .journal-page .journal-radar-control[data-radar-control="uncertainty"]:focus-visible,
+html .journal-page .journal-radar-control[data-radar-control="uncertainty"][aria-pressed="true"] { border-color: #efb3c8; background: #d28ca51f; }
+.journal-radar-detail { min-height: 3.2em; margin: .35rem auto .8rem; color: var(--journal-muted); font-size: .84rem; line-height: 1.65; text-align: center; }
+.journal-radar-polarity { padding: .65rem .8rem; border-left: 2px solid #efb3c8; color: var(--journal-muted); font-size: .78rem !important; line-height: 1.6 !important; }
+@keyframes journal-radar-pulse { 0% { opacity: .55; transform: scale(.98); transform-origin: center; } 100% { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .journal-radar [data-radar-label], .journal-radar [data-radar-axis], .journal-radar [data-radar-point] { transition: none; } .journal-radar.is-pulsing .radar-fill { animation: none; } }
+.journal-radar:focus-visible { outline: 2px solid #8bdce5; outline-offset: 4px; }
