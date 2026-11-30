@@ -151,3 +151,31 @@ html .journal-page .journal-radar-control[data-radar-control="uncertainty"][aria
 @keyframes journal-radar-pulse { 0% { opacity: .55; transform: scale(.98); transform-origin: center; } 100% { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .journal-radar [data-radar-label], .journal-radar [data-radar-axis], .journal-radar [data-radar-point] { transition: none; } .journal-radar.is-pulsing .radar-fill { animation: none; } }
 .journal-radar:focus-visible { outline: 2px solid #8bdce5; outline-offset: 4px; }
+/* Distinct emotion colors keep the axes readable when the radar grows beyond six dimensions. */
+.journal-radar [data-radar-color="joy"] { --radar-emotion: #f2cf8f; }
+.journal-radar [data-radar-color="energy"] { --radar-emotion: #f2a65a; }
+.journal-radar [data-radar-color="calm"] { --radar-emotion: #8bdce5; }
+.journal-radar [data-radar-color="focus"] { --radar-emotion: #b8a6ff; }
+.journal-radar [data-radar-color="connection"] { --radar-emotion: #eaa6c6; }
+.journal-radar [data-radar-color="fulfillment"] { --radar-emotion: #a9dfb2; }
+.journal-radar [data-radar-color="stress"] { --radar-emotion: #ef927c; }
+.journal-radar [data-radar-color="anxiety"] { --radar-emotion: #efb3c8; }
+.journal-radar [data-radar-color="uncertainty"] { --radar-emotion: #d4a7ef; }
+.journal-radar [data-radar-label] { fill: var(--radar-emotion, currentColor); }
+.journal-radar [data-radar-axis] { stroke: var(--radar-emotion, var(--journal-line)); }
+.journal-radar [data-radar-point] { fill: var(--radar-emotion, #f5fbff); stroke: var(--radar-emotion, #8bdce5); }
+html .journal-page .journal-radar-control[data-radar-color] { border-color: color-mix(in srgb, var(--radar-emotion, #a5a1c6) 55%, transparent); }
+html .journal-page .journal-radar-control[data-radar-color]:hover,
+html .journal-page .journal-radar-control[data-radar-color]:focus-visible,
+html .journal-page .journal-radar-control[data-radar-color][aria-pressed="true"] { border-color: var(--radar-emotion, #8bdce5); background: color-mix(in srgb, var(--radar-emotion, #8bdce5) 16%, transparent); }
+.journal-radar [data-radar-label].is-active { fill: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-axis].is-active { stroke: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-point].is-active { stroke: var(--radar-emotion, #8bdce5); }
+
+/* Keep short months compact while giving the card a small visual anchor. */
+.journal-details { align-items: start; }
+.journal-note,.journal-mood { align-self: start; }
+.journal-note-short { padding-bottom: 1.15rem; }
+.journal-note-short::after { content: '✦  ·  ✦'; display: block; margin-top: 1.15rem; color: #8bdce5aa; font-size: .85rem; letter-spacing: .45em; text-align: center; }
+.journal-photo-placeholder { position: relative; min-height: 0; background: radial-gradient(circle at 50% 42%,#8bdce51c 0 2px,transparent 3px),linear-gradient(145deg,#93b9e30c,#a68bc41a); }
+.journal-photo-placeholder::before { content: '✦'; color: #b9a5e680; font-size: 1.35rem; position: absolute; top: 35%; left: 50%; transform: translate(-50%,-50%); }
+.journal-photo-placeholder::after { content: '生活照片待补 / Life photo to add'; color: var(--journal-muted); font-size: .72rem; letter-spacing: .04em; position: absolute; bottom: 18%; left: 0; right: 0; text-align: center; }
+@media(max-width:600px){.journal-note-short::after{margin-top:.8rem}.journal-photo-placeholder::after{font-size:.66rem}}
