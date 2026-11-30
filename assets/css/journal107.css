@@ -179,3 +179,10 @@ html .journal-page .journal-radar-control[data-radar-color][aria-pressed="true"]
 .journal-photo-placeholder::before { content: '✦'; color: #b9a5e680; font-size: 1.35rem; position: absolute; top: 35%; left: 50%; transform: translate(-50%,-50%); }
 .journal-photo-placeholder::after { content: '生活照片待补 / Life photo to add'; color: var(--journal-muted); font-size: .72rem; letter-spacing: .04em; position: absolute; bottom: 18%; left: 0; right: 0; text-align: center; }
 @media(max-width:600px){.journal-note-short::after{margin-top:.8rem}.journal-photo-placeholder::after{font-size:.66rem}}
+
+/* Monthly pages stay balanced without a redundant heading row. */
+.journal-note { position: relative; }
+.journal-note::before { content: '✦'; position: absolute; top: .9rem; right: 1.1rem; color: #8bdce588; font-size: .75rem; }
+.journal-note-body { display: grid; gap: .62rem; }
+.journal-note-body p { margin: 0; }
+.journal-details { align-items: start; }

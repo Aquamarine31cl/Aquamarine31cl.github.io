@@ -22,17 +22,7 @@
           "uncertainty": 4
         },
         "summary_zh": "考试、熬夜实验和混乱的课题推进让这一月的压力很高，但专注和团队协作仍然在。",
-        "summary_en": "Exams, late-night experiments and a messy project made this a high-pressure month, while focus and teamwork remained.",
-        "evidence_zh": [
-          "两周考了六门专业课",
-          "ROS 连着测了好几天，做到凌晨三四点",
-          "课题乱七八糟地往前推进"
-        ],
-        "evidence_en": [
-          "Six major-course exams in two weeks",
-          "Several days of ROS measurements until three or four in the morning",
-          "The project moved forward in a messy rhythm"
-        ]
+        "summary_en": "Exams, late-night experiments and a messy project made this a high-pressure month, while focus and teamwork remained."
       }
     },
     {
@@ -55,17 +45,7 @@
           "uncertainty": 5
         },
         "summary_zh": "GRE、保研或出国的选择和发表标准带来明显的不确定感，但课题最终有了发表结果。",
-        "summary_en": "The GRE, the choice between graduate recommendation and studying abroad, and publication standards created strong uncertainty, but the project eventually produced a publication.",
-        "evidence_zh": [
-          "国内保研还是出国",
-          "GRE 地狱难度，直接迷茫ing",
-          "师兄仍然觉得不能发文章"
-        ],
-        "evidence_en": [
-          "Choosing between graduate recommendation and studying abroad",
-          "The GRE felt like hell and left me confused",
-          "The senior still did not think the paper was ready"
-        ]
+        "summary_en": "The GRE, the choice between graduate recommendation and studying abroad, and publication standards created strong uncertainty, but the project eventually produced a publication."
       }
     },
     {
@@ -88,17 +68,7 @@
           "uncertainty": 3
         },
         "summary_zh": "生日、导师消息和团队补数据让这一月出现了转折，挑战杯也推进到了市赛。",
-        "summary_en": "A birthday, a message from the supervisor and more teamwork created a turning point, and the Challenge Cup project reached the city-level round.",
-        "evidence_zh": [
-          "生日之前被浇了一盆冷水",
-          "和小伙伴们过生日",
-          "挑战杯成功推到市赛"
-        ],
-        "evidence_en": [
-          "A bucket of cold water before the birthday",
-          "Celebrating with friends",
-          "The Challenge Cup project moved to the city-level round"
-        ]
+        "summary_en": "A birthday, a message from the supervisor and more teamwork created a turning point, and the Challenge Cup project reached the city-level round."
       }
     },
     {
@@ -121,17 +91,7 @@
           "uncertainty": 5
         },
         "summary_zh": "三个夏令营、连续面试、长途奔波和生产实习让这一月非常窒息，但也收获了交流、offer 和新的经历。",
-        "summary_en": "Three summer camps, repeated interviews, long-distance travel and the production internship made the month suffocating, but it also brought exchanges, offers and new experiences.",
-        "evidence_zh": [
-          "一个月去了三个夏令营",
-          "杭州东站到北京的牛马专列",
-          "生产实习和复旦 offer"
-        ],
-        "evidence_en": [
-          "Three summer camps in one month",
-          "The workhorse train from Hangzhou to Beijing",
-          "The production internship and the Fudan offer"
-        ]
+        "summary_en": "Three summer camps, repeated interviews, long-distance travel and the production internship made the month suffocating, but it also brought exchanges, offers and new experiences."
       }
     },
     {
@@ -154,17 +114,7 @@
           "uncertainty": 2
         },
         "summary_zh": "回家、老同学、掼蛋、西瓜和第一次认真写网站，让这个月重新松弛下来。",
-        "summary_en": "Going home, seeing old classmates, playing Guandan, eating watermelon and learning to build a website made the month feel relaxed again.",
-        "evidence_zh": [
-          "回家以后和老同学出去吃吃玩玩",
-          "每周固定掼蛋和抱着西瓜啃",
-          "第一次比较正式地学怎么写网站"
-        ],
-        "evidence_en": [
-          "Going out with old classmates after returning home",
-          "Playing Guandan every week and eating watermelon",
-          "Seriously starting to learn how to build a website"
-        ]
+        "summary_en": "Going home, seeing old classmates, playing Guandan, eating watermelon and learning to build a website made the month feel relaxed again."
       }
     },
     {
@@ -187,17 +137,7 @@
           "uncertainty": 2
         },
         "summary_zh": "直博 offer、团队和书院的支持让保研有了结果，也让感谢和对未来的期待集中涌了出来。",
-        "summary_en": "The direct PhD offer and the support of the team and college gave the graduate-recommendation process an answer, bringing a strong sense of gratitude and hope for the future.",
-        "evidence_zh": [
-          "拿到直博 offer，保研告一段落",
-          "感谢国豪书院、老师和团队",
-          "阿里山奖学金和 gap 安排"
-        ],
-        "evidence_en": [
-          "Receiving a direct PhD offer and ending graduate recommendation",
-          "Thanking Guohao College, the teachers and the team",
-          "The Alishan Scholarship and a gap plan"
-        ]
+        "summary_en": "The direct PhD offer and the support of the team and college gave the graduate-recommendation process an answer, bringing a strong sense of gratitude and hope for the future."
       }
     },
     {
@@ -220,17 +160,7 @@
           "uncertainty": 3
         },
         "summary_zh": "挑战杯结果带来一点失落，但学术交流、旅行、聚餐和与亲友的交流又把情绪拉了回来。",
-        "summary_en": "The Challenge Cup result brought some disappointment, but academic exchange, travel, dinners and conversations with friends and family lifted the month again.",
-        "evidence_zh": [
-          "国庆第二天收到挑战杯三等奖",
-          "北京理工大学学术交流拿到二等奖",
-          "去了绍兴、宁波和北师大"
-        ],
-        "evidence_en": [
-          "Receiving the Challenge Cup third prize during the National Day holiday",
-          "Winning second prize at the BIT academic exchange",
-          "Visiting Shaoxing, Ningbo and Beijing Normal University"
-        ]
+        "summary_en": "The Challenge Cup result brought some disappointment, but academic exchange, travel, dinners and conversations with friends and family lifted the month again."
       }
     }
   ],

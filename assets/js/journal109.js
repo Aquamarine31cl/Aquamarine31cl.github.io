@@ -8,6 +8,7 @@
   const tr=(en,zh)=>lang==='en'?en:zh;
   const monthName=(n,mode=lang)=>mode==='en'?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][n-1]:n+'月';
   function localized(o,field){const value=o?.[field+'_'+lang];if(value)return value;const legacy=o?.[field]||'';return lang==='en'&&/[\u3400-\u9fff]/.test(legacy)?'English translation pending.':legacy;}
+  function noteParagraphs(text){return String(text||'').split(/\n\s*\n|\n/).map(value=>value.trim()).filter(Boolean);}
   const axisMeta={joy:{en:'Mood',zh:'心情',tone:'positive',color:'joy'},energy:{en:'Energy',zh:'精力',tone:'positive',color:'energy'},calm:{en:'Calm',zh:'平静',tone:'positive',color:'calm'},focus:{en:'Focus',zh:'专注',tone:'positive',color:'focus'},connection:{en:'Connection',zh:'联结',tone:'positive',color:'connection'},fulfillment:{en:'Fulfillment',zh:'充实',tone:'positive',color:'fulfillment'},stress:{en:'Stress',zh:'压力',tone:'negative',color:'stress'},anxiety:{en:'Anxiety',zh:'焦虑',tone:'negative',color:'anxiety'},uncertainty:{en:'Uncertainty',zh:'不确定',tone:'negative',color:'uncertainty'}};
   const axis=id=>axisMeta[id]?.[lang]||id;
   const axisTone=id=>axisMeta[id]?.tone||'positive';
@@ -85,9 +86,9 @@
     const tabs=node('div','journal-tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label',tr("Journal view","手记视图"));for(const [id,title]of [['monthly',tr("Monthly","月记")],['annual',tr("Year in review","年计")]]){const button=node('button','',title);button.type='button';button.setAttribute('aria-pressed',String(tab===id));button.addEventListener('click',()=>{tab=id;render();app.querySelector('.journal-tabs button[aria-pressed=true]')?.focus({preventScroll:true});});tabs.append(button);}toolbar.append(tabs);app.append(toolbar);
     if(tab==='annual'){renderAnnual();return;}
     const months=node('nav','journal-months');if(currentYear().months.length<12){months.classList.add('journal-months-partial');months.style.setProperty('--journal-month-count',Math.min(5,currentYear().months.length));}months.setAttribute('aria-label',tr("Choose a month","选择月份"));for(const entry of currentYear().months){const i=entry.month;const button=node('button','',monthName(i));button.type='button';button.setAttribute('aria-pressed',String(monthNumber===i));button.addEventListener('click',()=>{monthNumber=i;render();app.querySelector('.journal-months button[aria-pressed=true]')?.focus({preventScroll:true});});months.append(button);}app.append(months);
-    const m=currentMonth(),heading=node('header','journal-heading');heading.append(node('h2','',localized(m,'title')||tr(monthName(m.month)+' '+currentYear().year,currentYear().year+'年 · '+m.month+'月')),node('p','',recorded(m)?tr("This month, remembered","这一月，留在这里"):tr("No entry yet","这一月，尚待记录")));app.append(heading);
+    const m=currentMonth();
     const strip=node('div','journal-photos');m.photos.forEach(p=>strip.append(photoFace(p,m.photos)));app.append(strip);
-    const details=node('div','journal-details'),noteText=localized(m,'note'),note=node('article','journal-note'+(noteText.trim().length<360?' journal-note-short':''));note.append(node('h3','',tr("Monthly notes","这一月的文字")),node('p',noteText?'':'journal-empty',noteText||tr("Add photographs, moments and thoughts when you are ready.","照片、发生过的事，和当时的想法，都可以慢慢补上。")));details.append(note,radar(m.analysis));app.append(details);
+    const details=node('div','journal-details'),noteText=localized(m,'note'),note=node('article','journal-note'+(noteText.trim().length<360?' journal-note-short':''));const body=node('div','journal-note-body');if(noteText.trim()){noteParagraphs(noteText).forEach(value=>body.append(node('p','',lang==='zh'?'　　'+value:value)));}else body.append(node('p','journal-empty',tr("Add photographs, moments and thoughts when you are ready.","照片、发生过的事，和当时的想法，都可以慢慢补上。")));note.append(body);details.append(note,radar(m.analysis));app.append(details);
   }
   function radar(analysis){
     const dims=dimensionsFor(analysis),count=dims.length;
@@ -111,7 +112,7 @@
     section.append(controls,detail,values);
     if(dims.some(([id])=>axisTone(id)==='negative'))section.append(node('p','journal-radar-polarity',tr('Higher scores show stronger intensity. For Stress, Anxiety and Uncertainty, a higher score means a heavier load, not a better state.','分数表示强度；压力、焦虑和不确定性分数越高，代表负荷越强，不代表状态更好。')));
     section.append(node('p',valid?'':'journal-empty',valid?(localized(analysis,'summary')||tr("This month’s reflection is ready.","这一月的状态已整理。")):tr('Add your entry before reflecting on this month’s mood and state.','等故事写下，再回看这一月的心情与状态。')));
-    const translatedEvidence=analysis?.['evidence_'+lang],evidenceItems=translatedEvidence?.length?translatedEvidence:analysis?.evidence||[];if(valid&&evidenceItems.length){const evidence=node('details','journal-evidence');evidence.append(node('summary','',tr("Basis for this reflection","整理依据")));const list=node('ul');evidenceItems.forEach(t=>list.append(node('li','',lang==='en'&&/[\u3400-\u9fff]/.test(String(t))?'English translation pending.':String(t))));evidence.append(list);section.append(evidence);}return section;
+    return section;
   }
   function representative(m){return m.photos[m.highlight||0]?.src?m.photos[m.highlight||0]:m.photos.find(p=>p.src)||m.photos[0];}
   function renderAnnual(){
