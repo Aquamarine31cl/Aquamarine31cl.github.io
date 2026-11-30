@@ -110,7 +110,6 @@
     const values=node('dl');
     for(const[id]of dims){const item=node('div');item.dataset.radarId=id;item.dataset.radarTone=axisTone(id);item.dataset.radarColor=axisColor(id);const button=node('button','journal-radar-control',axis(id));button.type='button';button.dataset.radarControl=id;button.dataset.radarColor=axisColor(id);button.setAttribute('aria-pressed','false');controls.append(button);const dd=node('dd','',valid?analysis.scores[id]+' / 5':tr('Not reviewed','待整理'));dd.dataset.radarScore=id;item.append(node('dt','',axis(id)),dd);values.append(item);}
     section.append(controls,detail,values);
-    if(dims.some(([id])=>axisTone(id)==='negative'))section.append(node('p','journal-radar-polarity',tr('Higher scores show stronger intensity. For Stress, Anxiety and Uncertainty, a higher score means a heavier load, not a better state.','分数表示强度；压力、焦虑和不确定性分数越高，代表负荷越强，不代表状态更好。')));
     section.append(node('p',valid?'':'journal-empty',valid?(localized(analysis,'summary')||tr("This month’s reflection is ready.","这一月的状态已整理。")):tr('Add your entry before reflecting on this month’s mood and state.','等故事写下，再回看这一月的心情与状态。')));
     return section;
   }

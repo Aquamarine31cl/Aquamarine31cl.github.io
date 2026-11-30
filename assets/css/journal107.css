@@ -25,7 +25,7 @@ button.journal-photo-face { padding: 0; border-radius: 16px; }
 .journal-photo-face img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .journal-photo-face span { color: var(--journal-muted); font-size: .94rem; letter-spacing: .08em; }
 .journal-photo figcaption { min-height: 1.7em; margin: .6rem .2rem 0; font-size: .875rem; color: var(--journal-muted); line-height: 1.7; overflow-wrap: anywhere; }
-.journal-details { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(280px,.9fr); gap: 1.2rem; margin-top: 1.5rem; }
+.journal-details { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(280px,.9fr); gap: 1.2rem; margin-top: 1.5rem; align-items: stretch; }
 .journal-note,.journal-mood,.journal-year-note { min-width: 0; border: 1px solid var(--journal-line); border-radius: 18px; padding: clamp(1.1rem,2.5vw,1.6rem); background: linear-gradient(150deg,#8acbd60b,#b498de0c); }
 .journal-app h3 { font-size: 1.15rem; margin: 0 0 .9rem; line-height: 1.5; }
 .journal-note p,.journal-year-note p { margin: 0; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -59,7 +59,7 @@ button.journal-photo-face { padding: 0; border-radius: 16px; }
 .journal-view img { display: block; margin: auto; max-width: 100%; max-height: 65vh; max-height: 65dvh; object-fit: contain; }
 .journal-view p { margin: 0; line-height: 1.7; }
 .journal-view-open { overflow: hidden; }
-@media(max-width:1000px) { .journal-months { grid-template-columns: repeat(6,minmax(0,1fr)); } .journal-details { grid-template-columns: 1fr; } }
+@media(max-width:1000px) { .journal-months { grid-template-columns: repeat(6,minmax(0,1fr)); } .journal-details { grid-template-columns: 1fr; } .journal-note,.journal-mood { height: auto; } }
 @media(max-width:600px) {
   .journal-months { grid-template-columns: repeat(4,minmax(0,1fr)); }
   .journal-toolbar { align-items: flex-start; }
@@ -147,7 +147,6 @@ html .journal-page .journal-radar-control[data-radar-control="uncertainty"]:hove
 html .journal-page .journal-radar-control[data-radar-control="uncertainty"]:focus-visible,
 html .journal-page .journal-radar-control[data-radar-control="uncertainty"][aria-pressed="true"] { border-color: #efb3c8; background: #d28ca51f; }
 .journal-radar-detail { min-height: 3.2em; margin: .35rem auto .8rem; color: var(--journal-muted); font-size: .84rem; line-height: 1.65; text-align: center; }
-.journal-radar-polarity { padding: .65rem .8rem; border-left: 2px solid #efb3c8; color: var(--journal-muted); font-size: .78rem !important; line-height: 1.6 !important; }
 @keyframes journal-radar-pulse { 0% { opacity: .55; transform: scale(.98); transform-origin: center; } 100% { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .journal-radar [data-radar-label], .journal-radar [data-radar-axis], .journal-radar [data-radar-point] { transition: none; } .journal-radar.is-pulsing .radar-fill { animation: none; } }
 .journal-radar:focus-visible { outline: 2px solid #8bdce5; outline-offset: 4px; }
@@ -170,19 +169,16 @@ html .journal-page .journal-radar-control[data-radar-color]:focus-visible,
 html .journal-page .journal-radar-control[data-radar-color][aria-pressed="true"] { border-color: var(--radar-emotion, #8bdce5); background: color-mix(in srgb, var(--radar-emotion, #8bdce5) 16%, transparent); }
 .journal-radar [data-radar-label].is-active { fill: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-axis].is-active { stroke: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-point].is-active { stroke: var(--radar-emotion, #8bdce5); }
 
-/* Keep short months compact while giving the card a small visual anchor. */
-.journal-details { align-items: start; }
-.journal-note,.journal-mood { align-self: start; }
-.journal-note-short { padding-bottom: 1.15rem; }
-.journal-note-short::after { content: '✦  ·  ✦'; display: block; margin-top: 1.15rem; color: #8bdce5aa; font-size: .85rem; letter-spacing: .45em; text-align: center; }
+/* Keep both monthly cards on one measured frame, with a quiet footer ornament. */
+.journal-note,.journal-mood { position: relative; height: 100%; box-sizing: border-box; padding-bottom: 3.15rem; overflow: hidden; }
+.journal-note::after,.journal-mood::after { content: '✦  ·  ✦'; position: absolute; left: 1.25rem; right: 1.25rem; bottom: .8rem; padding-top: .55rem; border-top: 1px solid #8bdce538; color: #8bdce5aa; font-size: .78rem; letter-spacing: .45em; line-height: 1; text-align: center; }
+.journal-note-short { padding-bottom: 3.15rem; }
 .journal-photo-placeholder { position: relative; min-height: 0; background: radial-gradient(circle at 50% 42%,#8bdce51c 0 2px,transparent 3px),linear-gradient(145deg,#93b9e30c,#a68bc41a); }
 .journal-photo-placeholder::before { content: '✦'; color: #b9a5e680; font-size: 1.35rem; position: absolute; top: 35%; left: 50%; transform: translate(-50%,-50%); }
 .journal-photo-placeholder::after { content: '生活照片待补 / Life photo to add'; color: var(--journal-muted); font-size: .72rem; letter-spacing: .04em; position: absolute; bottom: 18%; left: 0; right: 0; text-align: center; }
 @media(max-width:600px){.journal-note-short::after{margin-top:.8rem}.journal-photo-placeholder::after{font-size:.66rem}}
 
 /* Monthly pages stay balanced without a redundant heading row. */
-.journal-note { position: relative; }
 .journal-note::before { content: '✦'; position: absolute; top: .9rem; right: 1.1rem; color: #8bdce588; font-size: .75rem; }
 .journal-note-body { display: grid; gap: .62rem; }
 .journal-note-body p { margin: 0; }
-.journal-details { align-items: start; }
