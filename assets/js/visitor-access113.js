@@ -4,7 +4,7 @@ const dialog=document.getElementById('access-dialog');if(!dialog)return;
 const scope=dialog.dataset.accessScope;
 const access={
  online:{digest:'2c797a24916908c6e855d9416e925d5a3da49aea2f58e7abdb51c7944cd9ce81',message:'Online Posts is unlocked in this tab.'},
- personal:{digest:'d2afda62e7daaf09793e8e9492a8d44747bdd6d5c8c0d381bfd5227479f78caf',message:'Personal and Daily Events are unlocked in this tab.'},
+ personal:{digest:'d2afda62e7daaf09793e8e9492a8d44747bdd6d5c8c0d381bfd5227479f78caf',message:'Personal and Monthly Highlights are unlocked in this tab.'},
  site:{
   digest:'4527b7b28937d4523a4ec170de8e9eff79644b2614e07f458ba79895f6705b97',
   message:'This part of the site is unlocked in this tab.'

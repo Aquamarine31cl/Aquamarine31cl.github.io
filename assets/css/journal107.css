@@ -170,7 +170,14 @@ html .journal-page .journal-radar-control[data-radar-color][aria-pressed="true"]
 .journal-radar [data-radar-label].is-active { fill: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-axis].is-active { stroke: var(--radar-emotion, #8bdce5); } .journal-radar [data-radar-point].is-active { stroke: var(--radar-emotion, #8bdce5); }
 
 /* Keep both monthly cards on one measured frame, with a quiet footer ornament. */
-.journal-note,.journal-mood { position: relative; height: 100%; box-sizing: border-box; padding-bottom: 3.15rem; overflow: hidden; }
+.journal-note,.journal-mood { position: relative; display: flex; flex-direction: column; align-self: stretch; min-height: 0; box-sizing: border-box; padding-bottom: 3.15rem; overflow: hidden; }
+.journal-note > :not(.journal-card-ornament),.journal-mood > :not(.journal-card-ornament) { flex: 0 0 auto; }
+.journal-card-ornament { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; color: #9bcbd4; pointer-events: none; }
+.journal-mood .journal-card-ornament { color: #c0abe8; }
+.journal-card-ornament svg { position: absolute; inset: 12px 0; width: 100%; height: calc(100% - 24px); }
+html[data-theme=light] .journal-card-ornament { color: #487e90; }
+html[data-theme=light] .journal-mood .journal-card-ornament { color: #8067aa; }
+@media(max-width:1000px) { .journal-card-ornament { display: none; } }
 .journal-note::after,.journal-mood::after { content: '✦  ·  ✦'; position: absolute; left: 1.25rem; right: 1.25rem; bottom: .8rem; padding-top: .55rem; border-top: 1px solid #8bdce538; color: #8bdce5aa; font-size: .78rem; letter-spacing: .45em; line-height: 1; text-align: center; }
 .journal-note-short { padding-bottom: 3.15rem; }
 .journal-photo-placeholder { position: relative; min-height: 0; background: radial-gradient(circle at 50% 42%,#8bdce51c 0 2px,transparent 3px),linear-gradient(145deg,#93b9e30c,#a68bc41a); }
@@ -182,3 +189,17 @@ html .journal-page .journal-radar-control[data-radar-color][aria-pressed="true"]
 .journal-note::before { content: '✦'; position: absolute; top: .9rem; right: 1.1rem; color: #8bdce588; font-size: .75rem; }
 .journal-note-body { display: grid; gap: .62rem; }
 .journal-note-body p { margin: 0; }
+
+/* One event per month; editorial significance determines the photo footprint. */
+.journal-year-grid { grid-template-columns: repeat(12,minmax(0,1fr)); grid-auto-flow: row dense; grid-auto-rows: clamp(155px,15vw,220px); margin-bottom: 1.2rem; }
+.journal-year-cell { aspect-ratio: auto; }
+.journal-year-frame { height: 100%; }
+.journal-year-grid .journal-photo-face { box-sizing: border-box; padding-bottom: 4.6rem; }
+html .journal-page .journal-year-grid button.journal-photo-face { padding-bottom: 4.6rem; }
+.journal-year-label { min-height: 4.15rem; padding: .45rem .65rem; box-sizing: border-box; text-align: left; line-height: 1.3; background: #17182ce8; }
+.journal-year-month { display: block; font-size: .95rem; font-weight: 600; }
+.journal-year-event { display: block; margin-top: .2rem; font-size: .8rem; color: #c8c1d8; }
+.journal-year-grid .journal-photo-placeholder { background: radial-gradient(ellipse at 50% 38%,#8bdce515,transparent 60%),linear-gradient(135deg,#8bdce509,#b9a5e610); }
+.journal-year-grid .journal-photo-placeholder::before { content: ''; width: 46%; height: 19%; border: 1px solid #8bdce563; border-radius: 50%; transform: translate(-50%,-50%) rotate(-24deg); }
+.journal-year-grid .journal-photo-placeholder::after { content: none; }
+@media(max-width:600px) { .journal-year-grid { grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: 175px; } .journal-year-cell { grid-column: span 1 !important; } .journal-year-cell[data-annual-importance="3"],.journal-year-cell[data-annual-importance="4"] { grid-column: span 2 !important; } }
