@@ -182,7 +182,7 @@ html[data-theme=light] .journal-mood .journal-card-ornament { color: #8067aa; }
 .journal-note-short { padding-bottom: 3.15rem; }
 .journal-photo-placeholder { position: relative; min-height: 0; background: radial-gradient(circle at 50% 42%,#8bdce51c 0 2px,transparent 3px),linear-gradient(145deg,#93b9e30c,#a68bc41a); }
 .journal-photo-placeholder::before { content: '✦'; color: #b9a5e680; font-size: 1.35rem; position: absolute; top: 35%; left: 50%; transform: translate(-50%,-50%); }
-.journal-photo-placeholder::after { content: '生活照片待补 / Life photo to add'; color: var(--journal-muted); font-size: .72rem; letter-spacing: .04em; position: absolute; bottom: 18%; left: 0; right: 0; text-align: center; }
+.journal-photo-placeholder::after { content: 'Life photo to add'; color: var(--journal-muted); font-size: .72rem; letter-spacing: .04em; position: absolute; bottom: 18%; left: 0; right: 0; text-align: center; }
 @media(max-width:600px){.journal-note-short::after{margin-top:.8rem}.journal-photo-placeholder::after{font-size:.66rem}}
 
 /* Monthly pages stay balanced without a redundant heading row. */

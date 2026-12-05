@@ -1,7 +1,7 @@
 {
   "title": "Milestones, Earned.",
   "intro": "Honors and competition awards across national, provincial and school levels.",
-  "basis": "The totals cover both honors and competition awards: 9 international/national, 16 provincial/ministerial and 30 school-level. Only selected representative achievements are listed below; this is not an exhaustive record. The three awards from November 2021 are already included in these totals.",
+  "basis": "The totals cover both honors and competition awards: 9 international/national, 16 provincial/ministerial and 31 school-level. Only selected representative achievements are listed below; this is not an exhaustive record. The three awards from November 2021 are already included in these totals.",
   "groups": [
     {
       "id": "international-national",
@@ -25,7 +25,7 @@
       "short": "School-Level",
       "subtitle": "Growing within the community",
       "number": "03",
-      "total": 30
+      "total": 31
     }
   ],
   "awards": [
@@ -64,14 +64,14 @@
     {
       "id": "award-03",
       "date": "2025.12",
-      "title": "Academic Star Pacemaker of Tongji University",
+      "title": "Academic Star Pacesetter of Tongji University",
       "distinction": "",
       "detail": "The Highest Honor in the Field of Undergraduate Academic Achievements",
       "kind": "honor",
       "level": "university",
       "featured": true,
       "image": "/images/honors/manga-101/selected-award-2.jpg",
-      "image_alt": "Tongji University Academic Star Pacemaker certificate",
+      "image_alt": "Tongji University Academic Star Pacesetter certificate",
       "image_orientation": "landscape",
       "image_preview": "/images/previews-104/award-03.jpg",
       "image_width": 1448,

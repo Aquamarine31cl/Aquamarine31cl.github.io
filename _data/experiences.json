@@ -19,7 +19,7 @@
         {
           "id": "football",
           "title": "Football",
-          "team": "22级隼与湖鱼队",
+          "team": "Class of 2022 Falcons and Lake Fish",
           "university": {
             "year": 2024,
             "result": "Third place"
@@ -44,7 +44,7 @@
               "preview": "/images/previews-104/football-0.jpg",
               "width": 1448,
               "height": 1086,
-              "caption": "22级隼与湖鱼队 · University football"
+              "caption": "Class of 2022 Falcons and Lake Fish · University football"
             },
             {
               "src": "/images/experiences/manga-102/school-team.jpg",
@@ -111,10 +111,10 @@
     {
       "id": "moments",
       "index": "03",
-      "title": "Monthly Highlights",
+      "title": "Daily events",
       "art": "moments",
       "entries": [],
-      "subtitle": "Important moments, collected month by month."
+      "subtitle": "Monthly notes, photographs and a year in review."
     }
   ]
 }
