@@ -117,6 +117,8 @@
     return m.photos[m.highlight||0]?.src?m.photos[m.highlight||0]:m.photos.find(p=>p.src)||m.photos[0];
   }
   function annualLayout(y){
+    if(y.months.length===4){const ordered=[...y.months].sort((a,b)=>(b.annual?.importance||1)-(a.annual?.importance||1)||a.month-b.month);return {rows:2,items:ordered.map((month,i)=>({month,col:i?(i-1)*4:0,row:i?1:0,cols:i?4:12,rows:1}))};}
+
     const ordered=[...y.months].sort((a,b)=>(b.annual?.importance||1)-(a.annual?.importance||1)||a.month-b.month),occupied=[],items=[];
     for(const month of ordered){const priority=month.annual?.importance||1,cols=priority>=3?6:4,rows=priority>=4?2:1;let row=0,col=0,found=false;
       while(!found){for(col=0;col<=12-cols;col++){let fits=true;for(let r=row;r<row+rows;r++)for(let c=col;c<col+cols;c++)if(occupied[r]?.[c])fits=false;if(fits){found=true;break;}}if(!found)row++;}

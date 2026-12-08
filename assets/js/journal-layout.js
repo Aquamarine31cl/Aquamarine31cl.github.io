@@ -1,7 +1,7 @@
 /* Surplus card space becomes a small interactive patch of zodiac sky. */
 (() => {
   'use strict';const app=document.querySelector('[data-personal-journal]');if(!app)return;let current=null,observer=null,frame=0;
-  function draw(){if(!current?.isConnected)return;current.querySelectorAll('.journal-card-ornament').forEach((box,side)=>{window.AquamarineZodiac?.decorate(box,{seed:Number(current.dataset.ornamentSeed||1),side});});}
+  function draw(){if(!current?.isConnected)return;current.querySelectorAll('.journal-card-ornament').forEach((box,side)=>{const month=((Number(current.dataset.ornamentSeed||1)-1)%12)+1;box.dataset.zodiacMonth=String(month);window.AquamarineZodiac?.decorate(box,{seed:Number(current.dataset.ornamentSeed||1)*2+side,side,signIndex:(month+8)%12});});}
   function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);}
   function mount(card){const box=document.createElement('button');box.type='button';box.className='journal-card-ornament';box.tabIndex=-1;card.append(box);let pointerFrame=0;
     box.addEventListener('click',()=>{const api=window.AquamarineZodiac,id=box.dataset.zodiacOrnament;if(!api||!id)return;if(box.classList.contains('is-found'))api.open(api.signs.findIndex(s=>s.id===id),box);else api.discover(id,box);});

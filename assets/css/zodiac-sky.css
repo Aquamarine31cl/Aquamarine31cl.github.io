@@ -25,3 +25,12 @@ html[data-theme=light] .journal-card-ornament .zodiac-line{stroke:#526fa0;filter
 @media(max-width:430px){html .zodiac-dialog .zodiac-sign{width:42px;height:42px;min-width:42px;min-height:42px;font-size:24px;}.zodiac-dialog{width:calc(100vw - 16px);max-width:calc(100vw - 16px);padding:.85rem;}.zodiac-floating-controls{right:.6rem;bottom:.6rem;}}
 @media(prefers-reduced-motion:reduce){.zodiac-ecliptic,.zodiac-parallax{transform:none!important;transition:none!important;}.zodiac-dialog *,.journal-card-ornament *,.zodiac-ecliptic *{animation:none!important;transition:none!important;}}
 @media print{.zodiac-ecliptic,.zodiac-floating-controls,.zodiac-dialog,.zodiac-launcher,.zodiac-footer-launcher{display:none!important;}}
+
+/* Monthly constellations remain present even when both columns have equal content. */
+html .journal-page .journal-app button.journal-card-ornament{display:block;min-height:180px;flex:1 0 180px;margin-top:1rem;border-top:1px solid #8bdce522;border-radius:0;background:transparent;}
+html[data-theme=dark] .journal-page .journal-app button.journal-card-ornament{background:radial-gradient(ellipse at 12% 24%,#8bdce50a,transparent 42%),radial-gradient(ellipse at 88% 82%,#c9b3ea0b,transparent 45%);}
+.journal-card-ornament .zodiac-ornament-name{left:14px;right:auto;top:8px;text-align:left;}
+.journal-card-ornament .zodiac-ornament-action{left:auto;right:14px;bottom:2px;text-align:right;}
+.journal-mood .journal-card-ornament .zodiac-ornament-name{left:auto;right:14px;text-align:right;}
+.journal-mood .journal-card-ornament .zodiac-ornament-action{left:14px;right:auto;text-align:left;}
+@media(max-width:1000px){html .journal-page .journal-app button.journal-card-ornament{display:block;min-height:160px;flex:0 0 160px;height:160px;}}
