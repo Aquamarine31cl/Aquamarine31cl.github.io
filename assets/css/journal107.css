@@ -214,3 +214,18 @@ html .journal-page .journal-year-grid .journal-year-label{inset:8px auto auto 8p
 html .journal-page .journal-year-grid .journal-year-month{font-size:clamp(.65rem,1.3vw,.95rem);}
 html .journal-page .journal-year-grid .journal-year-event{display:none;}
 @media(max-width:600px){html .journal-page .journal-year-grid .journal-year-label{inset:4px auto auto 4px;padding:2px 5px;}}
+
+/* Fit the photograph to its frame; portrait images retain a taller footprint. */
+html .journal-page .journal-photos{display:flex;align-items:flex-start;gap:clamp(.5rem,1.3vw,1rem);}
+html .journal-page .journal-photos .journal-photo{flex:var(--photo-weight,1) 1 0;min-width:0;}
+html .journal-page .journal-photos .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333);box-sizing:border-box;}
+html .journal-page .journal-photos .journal-photo-face img{width:100%;height:100%;object-fit:cover;}
+html .journal-page .journal-year-grid{grid-template-columns:repeat(var(--annual-columns,3),minmax(0,1fr));}
+/* The expanded viewer has no fixed photo mat: its size follows the image. */
+.journal-view img{width:auto;height:auto;max-width:100%;}
+@media(max-width:600px){
+ html .journal-page .journal-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+ html .journal-page .journal-photos .journal-photo:first-child{grid-column:auto;}
+ html .journal-page .journal-photos .journal-photo:not(.is-portrait):first-child{grid-column:1/-1;}
+ html .journal-page .journal-photos .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333);}
+}
