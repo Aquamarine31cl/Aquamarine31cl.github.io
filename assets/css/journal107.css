@@ -203,3 +203,14 @@ html .journal-page .journal-year-grid button.journal-photo-face { padding-bottom
 .journal-year-grid .journal-photo-placeholder::before { content: ''; width: 46%; height: 19%; border: 1px solid #8bdce563; border-radius: 50%; transform: translate(-50%,-50%) rotate(-24deg); }
 .journal-year-grid .journal-photo-placeholder::after { content: none; }
 @media(max-width:600px) { .journal-year-grid { grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: 175px; } .journal-year-cell { grid-column: span 1 !important; } .journal-year-cell[data-annual-importance="3"],.journal-year-cell[data-annual-importance="4"] { grid-column: span 2 !important; } }
+
+/* Calendar photo wall: one edge-to-edge image per month, three across. */
+html .journal-page .journal-year-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;grid-auto-rows:auto;gap:0;}
+html .journal-page .journal-year-grid .journal-year-cell{grid-column:span 1!important;grid-row:span 1!important;aspect-ratio:4/3;border:0;border-radius:0;display:block;}
+html .journal-page .journal-year-grid .journal-year-frame{height:100%;}
+html .journal-page .journal-year-grid .journal-photo-face{width:100%;height:100%;padding:0!important;box-sizing:border-box;border:0;border-radius:0;}
+html .journal-page .journal-year-grid .journal-photo-face img{width:100%;height:100%;object-fit:cover;}
+html .journal-page .journal-year-grid .journal-year-label{inset:8px auto auto 8px;min-height:0;padding:3px 7px;line-height:1.3;background:#101827b8;border-radius:3px;}
+html .journal-page .journal-year-grid .journal-year-month{font-size:clamp(.65rem,1.3vw,.95rem);}
+html .journal-page .journal-year-grid .journal-year-event{display:none;}
+@media(max-width:600px){html .journal-page .journal-year-grid .journal-year-label{inset:4px auto auto 4px;padding:2px 5px;}}
