@@ -229,3 +229,14 @@ html .journal-page .journal-year-grid{grid-template-columns:repeat(var(--annual-
  html .journal-page .journal-photos .journal-photo:not(.is-portrait):first-child{grid-column:1/-1;}
  html .journal-page .journal-photos .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333);}
 }
+
+/* Albums with additional photographs form balanced rows of up to three. */
+html .journal-page .journal-photos{display:grid;grid-template-columns:1fr;gap:1rem;}
+html .journal-page .journal-photo-row{display:flex;align-items:flex-start;gap:clamp(.5rem,1.3vw,1rem);min-width:0;}
+@media(max-width:600px){html .journal-page .journal-photo-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}html .journal-page .journal-photo-row .journal-photo:only-child{grid-column:1/-1;}}
+
+@media(max-width:600px){html .journal-page .journal-photo-row{grid-template-columns:1fr;}html .journal-page .journal-photo-row .journal-photo{grid-column:1/-1!important;}}
+
+@media(max-width:600px){html .journal-page .journal-photos .journal-photo-row .journal-photo .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333);}}
+
+@media(max-width:600px){html .journal-page .journal-photos .journal-photo-row .journal-photo .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333)!important;}}

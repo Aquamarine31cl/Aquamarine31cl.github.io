@@ -87,7 +87,7 @@
     if(tab==='annual'){renderAnnual();return;}
     const months=node('nav','journal-months');if(currentYear().months.length<12){months.classList.add('journal-months-partial');months.style.setProperty('--journal-month-count',Math.min(5,currentYear().months.length));}months.setAttribute('aria-label',tr("Choose a month",""));for(const entry of currentYear().months){const i=entry.month;const button=node('button','',monthName(i));button.type='button';button.setAttribute('aria-pressed',String(monthNumber===i));button.addEventListener('click',()=>{monthNumber=i;render();app.querySelector('.journal-months button[aria-pressed=true]')?.focus({preventScroll:true});});months.append(button);}app.append(months);
     const m=currentMonth();
-    const strip=node('div','journal-photos');m.photos.forEach(p=>strip.append(photoFace(p,m.photos)));app.append(strip);
+    const strip=node('div','journal-photos');for(let i=0;i<m.photos.length;){const count=m.photos.length-i===4?2:Math.min(3,m.photos.length-i),row=node('div','journal-photo-row');m.photos.slice(i,i+count).forEach(p=>row.append(photoFace(p,m.photos)));strip.append(row);i+=count;}app.append(strip);
     const details=node('div','journal-details');details.dataset.ornamentSeed=currentYear().year*12+m.month;const noteText=localized(m,'note'),note=node('article','journal-note'+(noteText.trim().length<360?' journal-note-short':''));const body=node('div','journal-note-body');if(noteText.trim()){noteParagraphs(noteText).forEach(value=>body.append(node('p','',lang==='zh'?'　　'+value:value)));}else body.append(node('p','journal-empty',tr("Add photographs, moments and thoughts when you are ready.","、，，。")));note.append(body);details.append(note,radar(m.analysis));app.append(details);
   }
   function radar(analysis){
