@@ -14,8 +14,6 @@ main:
   - title: "Portfolio"
     url: /portfolio/
 
-  - title: "Personal"
-    url: /personal/
 
   - title: "Star Arcade"
     url: /star-arcade/
