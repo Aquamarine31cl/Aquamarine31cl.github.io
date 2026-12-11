@@ -3,16 +3,16 @@
     {
       "id": "expected",
       "label": "Total Assets",
-      "value": 178025,
+      "value": 182025,
       "capacity": 222025,
-      "liquid_y": 82.6
+      "liquid_y": 80.0
     },
     {
       "id": "held",
       "label": "Expected Compensation",
-      "value": 92625,
+      "value": 96625,
       "capacity": 136625,
-      "liquid_y": 91.2
+      "liquid_y": 89.4
     }
   ]
 }

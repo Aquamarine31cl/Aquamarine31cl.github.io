@@ -1,0 +1,10 @@
+{
+  "release": "home-and-2024h2-merged-20261211",
+  "manifest_sha256": "ea66b3127e94325e8bfae619507d69c2eef51f6056c65fd7122d4ec91219454f",
+  "new2024Photos": 18,
+  "correctedExistingPhotos": 1,
+  "balances": [
+    182025,
+    96625
+  ]
+}
