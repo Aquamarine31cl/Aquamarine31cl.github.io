@@ -1,0 +1,11 @@
+{
+  "release": "photo-order-layout-20261212",
+  "manifest_sha256": "fccc1a01dcce8be861b946eb7cefd761cd349c25499421c72282016bdda8b0a9",
+  "reviewedMonths": 51,
+  "reorderedMonths": 30,
+  "photoCount": 153,
+  "balances": [
+    182025,
+    96625
+  ]
+}

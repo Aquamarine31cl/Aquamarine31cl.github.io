@@ -64,16 +64,16 @@
     if(!p.src)return null;if(images.has(p.id))return images.get(p.id);
     const token=generation,currentKey=key;
     const task=(async()=>{const url=new URL(p.src,new URL(endpoint,location.href));const base=new URL('.',new URL(endpoint,location.href));if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname+'media/'))throw Error('Invalid photograph path.');
-      const response=await fetch(url);if(!response.ok)throw Error('Photograph unavailable.');const packet=await response.json();
+      const response=await fetch(url,{cache:'no-cache'});if(!response.ok)throw Error('Photograph unavailable.');const packet=await response.json();
       const raw=await decrypt(currentKey,packet,'personal-journal107:photo:'+p.id);if(token!==generation||!key)throw Error('Journal locked.');
       if(!['image/jpeg','image/png','image/webp'].includes(p.mime))throw Error('Invalid photograph type.');const blob=URL.createObjectURL(new Blob([raw],{type:p.mime}));urls.add(blob);return blob;
     })();images.set(p.id,task);task.catch(()=>images.delete(p.id));return task;
   }
   function photoFace(photo,photos,caption=true){
-    const face=node(photo.src?'button':'div','journal-photo-face');if(!photo.src)face.classList.add('journal-photo-placeholder');if(photo.src)face.type='button';
+    const knownRatio=photo.width>0&&photo.height>0?photo.width/photo.height:null;const face=node(photo.src?'button':'div','journal-photo-face');if(knownRatio){face.style.setProperty('--photo-ratio',knownRatio);face.classList.toggle('is-portrait',knownRatio<.9);}if(!photo.src)face.classList.add('journal-photo-placeholder');if(photo.src)face.type='button';
     face.append(node('span','',photo.src?tr("Loading…","…"):tr("Photo to add","")));
-    if(photo.src){const token=generation;picture(photo).then(async src=>{if(token!==generation)return;const image=node('img');image.alt=localized(photo,'caption')||tr("Monthly photograph","");image.src=src;await image.decode();if(token!==generation)return;face.replaceChildren(image);const ratio=image.naturalWidth/image.naturalHeight;face.style.setProperty('--photo-ratio',ratio);face.classList.toggle('is-portrait',ratio<.9);if(caption){const figure=face.closest('.journal-photo');if(figure){figure.style.setProperty('--photo-weight',Math.max(.1,ratio));figure.classList.toggle('is-portrait',ratio<.9);}}}).catch(()=>{if(token===generation)face.replaceChildren(node('span','',tr("This photograph is unavailable.","")));});face.addEventListener('click',()=>openViewer(photos,photos.indexOf(photo),face,true));}
-    if(!caption)return face;const figure=node('figure','journal-photo');figure.append(face);return figure;
+    if(photo.src){const token=generation;picture(photo).then(async src=>{if(token!==generation)return;const image=node('img');image.decoding='async';if(photo.width&&photo.height){image.width=photo.width;image.height=photo.height;}image.alt=localized(photo,'caption')||tr("Monthly photograph","");image.src=src;await image.decode();if(token!==generation)return;face.replaceChildren(image);const ratio=image.naturalWidth/image.naturalHeight;face.style.setProperty('--photo-ratio',ratio);face.classList.toggle('is-portrait',ratio<.9);if(caption){const figure=face.closest('.journal-photo');if(figure){figure.style.setProperty('--photo-weight',Math.max(.1,ratio));figure.classList.toggle('is-portrait',ratio<.9);}}}).catch(()=>{if(token===generation)face.replaceChildren(node('span','',tr("This photograph is unavailable.","")));});face.addEventListener('click',()=>openViewer(photos,photos.indexOf(photo),face,true));}
+    if(!caption)return face;const figure=node('figure','journal-photo');if(knownRatio){figure.style.setProperty('--photo-weight',Math.max(.1,knownRatio));figure.classList.toggle('is-portrait',knownRatio<.9);}figure.append(face);return figure;
   }
   function binsForYear(y){if(y.months.length===12)return bins;const groups=y.months.map(m=>[m.month]);while(groups.length>9){const tail=groups.pop();groups[groups.length-1].push(...tail);}while(groups.length<9)groups.push([]);return groups;}
   function currentYear(){return data.years[yearIndex];}

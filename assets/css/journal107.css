@@ -240,3 +240,10 @@ html .journal-page .journal-photo-row{display:flex;align-items:flex-start;gap:cl
 @media(max-width:600px){html .journal-page .journal-photos .journal-photo-row .journal-photo .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333);}}
 
 @media(max-width:600px){html .journal-page .journal-photos .journal-photo-row .journal-photo .journal-photo-face{aspect-ratio:var(--photo-ratio,1.333333)!important;}}
+
+/* Keep controls usable with longer labels and narrow viewports. */
+.journal-toolbar>*{min-width:0;}
+html .journal-page .journal-tabs{flex-wrap:wrap;}
+html .journal-page .journal-tabs button,html .journal-view-controls button{white-space:normal;overflow-wrap:anywhere;min-height:44px;}
+html .journal-page .journal-photo-face:focus-visible{outline:2px solid #f6d99d;outline-offset:-4px;}
+html .journal-view [data-count]{font-variant-numeric:tabular-nums;min-width:3.5em;text-align:center;}
