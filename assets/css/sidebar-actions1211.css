@@ -15,3 +15,23 @@ html .sky-atlas-dialog>.zodiac-atlas-link{display:block;box-sizing:border-box;wi
 html .sky-atlas-dialog .sky-moon-card{min-width:0;}
 html .sky-atlas-dialog .sky-moon-card>div{min-width:0;overflow-wrap:anywhere;}
 html .sky-atlas-dialog :is(.sky-trace-toggle,.sky-lunar-halo){box-sizing:border-box;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;}
+
+/* Keep ambient accents in sync without freezing page entrances or feedback. */
+html[data-background-motion="paused"] .masthead::after,
+html[data-background-motion="paused"] .heading-orbit::after,
+html[data-background-motion="paused"] :is(.section-constellation circle,.access-photo-veil>span:first-child,.daily-access-prompt>span,.visitor-orbit,.stat-orbit){
+ animation-play-state:paused!important
+}
+.zodiac-dialog{max-height:calc(100vh - 28px);max-height:calc(100dvh - 28px);overscroll-behavior:contain;scroll-padding-top:5rem}
+.zodiac-dialog[open] .zodiac-header{position:sticky;top:0;z-index:10;background:#171d36;border-radius:14px;padding:4px 8px}
+html .zodiac-dialog .zodiac-close{min-width:44px;min-height:44px;flex-shrink:0}
+@media(max-height:480px){
+ .zodiac-dialog{padding:8px 14px}
+ .zodiac-header .zodiac-eyebrow{display:none}
+ .zodiac-header #zodiac-heading{font-size:20px;margin:0}
+ .zodiac-dialog .zodiac-wheel{max-width:275px}
+ .zodiac-dialog .zodiac-symbol{display:none}
+}
+@media(max-height:480px) and (min-width:620px){
+ .zodiac-dialog .zodiac-body{grid-template-columns:minmax(245px, .9fr) minmax(0,1fr);gap:12px}
+}

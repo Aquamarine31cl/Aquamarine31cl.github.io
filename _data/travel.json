@@ -427,7 +427,7 @@
           "width": 1363,
           "height": 1154,
           "alt": "Mount Fuji framed by spring flowers",
-          "caption": "Exact location unconfirmed · Fujiyoshida",
+          "caption": "Mount Fuji in bloom, possibly from Yamanakako Hananomiyako Park",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -458,6 +458,10 @@
                   "title": "富士吉田观光官方 — 花之都公园介绍"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Mount Fuji in bloom, possibly from Yamanakako Hananomiyako Park"
             }
           }
         },
@@ -488,7 +492,7 @@
           "width": 1086,
           "height": 1448,
           "alt": "Cherry blossoms in Fujiyoshida",
-          "caption": "Exact location unconfirmed · Fujiyoshida",
+          "caption": "Cherry blossoms, possibly in Arakurayama Sengen Park",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -511,6 +515,10 @@
                   "title": "富士吉田市 — 新仓山浅间公园（候选排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Cherry blossoms, possibly in Arakurayama Sengen Park"
             }
           }
         }
@@ -925,21 +933,21 @@
           "thumbnail": "/images/travel/preview-104/shanghai-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "A landscaped garden path",
-          "caption": "Exact location unconfirmed · Shanghai",
+          "alt": "Rabbit figures and a fawn beside a curved slide in a Shanghai garden",
+          "caption": "A garden playground, possibly in Dongping National Forest Park, Chongming",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "具体公园待核实（彼得兔造景）",
-            "captionZh": "彼得兔主题园艺造景；具体公园待核实",
+            "landmark": "A garden playground, possibly in Dongping National Forest Park, Chongming",
+            "captionZh": "公园候选 · 崇明 · 东平国家森林公园",
             "evidence": [
               {
-                "url": "https://whlyj.sh.gov.cn/gqfc/20250603/d1ceff8787ca470b8f6fd4cdd60e4843.html",
-                "title": "上海市文化和旅游局 — 共青森林公园彼得兔主题活动（比对候选）"
+                "title": "崇明区政府 · 2023 崇明花朝节",
+                "url": "https://www.shcm.gov.cn/xwzx/002003/20230323/589038b6-8aec-42dd-a882-d197be6eb15b.html"
               }
             ],
-            "reason": "本轮高分图显示红衣蓝背带裤兔像、白兔与小鹿塑像、螺旋糖果装饰、不锈钢弯滑梯、蜂巢栏板。旧报告直接称“彼得兔”没有充分角色证据，应改为兔子造景；共青森林公园彼得兔活动也不足以定位。辰山、棒棒糖街区及儿童园资料尚未找到整套设施的一一匹配，维持待核实。",
-            "reviewedAt": "2026-11-22",
+            "reason": "园方所在区的花朝节报道提到搬运花苗的兔子和章鱼绿雕。旧照有推车兔和林间滑梯，尚未找到同一处设施的全景。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -957,6 +965,14 @@
                   "title": "金杨陆悦棒棒糖街区乐园设计介绍（排除明显不同的候选）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "A garden playground in Shanghai, with rabbits along the path"
+            },
+            "review1217r2": {
+              "scope": "candidate",
+              "caption": "A garden playground, possibly in Dongping National Forest Park, Chongming"
             }
           }
         }
@@ -1106,7 +1122,7 @@
           "width": 1422,
           "height": 1106,
           "alt": "A red gateway and garden steps",
-          "caption": "Exact location unconfirmed · Nanjing",
+          "caption": "Likely the Drum Tower in Gulou Park, Nanjing",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -1137,6 +1153,10 @@
                   "title": "南京市民族宗教事务局 — 灵谷寺"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Likely the Drum Tower in Gulou Park, Nanjing"
             }
           }
         }
@@ -1185,21 +1205,25 @@
           "thumbnail": "/images/travel/preview-104/shenzhen-2.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "A landscaped plaza in Shenzhen",
-          "caption": "Exact location unconfirmed · Shenzhen",
+          "alt": "Five stone basins linked by arcs of water on the HKUST campus in Hong Kong",
+          "caption": "The One-World Fountain at HKUST, Hong Kong",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "具体校园／园区待核实",
-            "captionZh": "园区庭院；深圳具体地点待核实",
+            "status": "verified",
+            "landmark": "The One-World Fountain at HKUST, Hong Kong",
+            "captionZh": "高度吻合 · 香港科技大学 · 天一泉",
             "evidence": [
               {
-                "url": "https://www.dpxq.gov.cn/zjdp/xqmxp/dpfg/content/post_7368385.html",
-                "title": "深圳市大鹏新区政府 — 国家基因库建筑（相邻组候选排查）"
+                "title": "港科大校园地标",
+                "url": "https://hkust.edu.hk/campus-highlights"
+              },
+              {
+                "title": "西贡树木园境地图",
+                "url": "https://www.greening.gov.hk/filemanager/greening/en/content_94/NT6_20150202_d.pdf#page=12"
               }
             ],
-            "reason": "高分图可见五个相连圆形浅池、蓝玻璃白小砖楼、后方米色尖山墙楼和棕榈。深大官方常见广场是中央浑天仪式单圆喷泉，不能与这组五池混同；暂无楼名、门牌或精确设施匹配，不升级为深圳大学，更不由同组国家基因库照片推断地点。",
-            "reviewedAt": "2026-11-22",
+            "reason": "旧照有四周各一块石头、中心一块石头的布局，水柱在中央和外圈之间交错。港科大官网说明中心石代表亚洲，其余四块分别代表其他大洲。香港发展局的园境地图也标出了图书馆旁的喷泉。保留相册原位，这张图的地点改为香港。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -1217,6 +1241,14 @@
                   "title": "深圳大学环境提升设计案例（候选排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "Five linked fountain pools in a Shenzhen courtyard"
+            },
+            "review1217": {
+              "scope": "landmark",
+              "caption": "The One-World Fountain at HKUST, Hong Kong"
             }
           }
         },
@@ -1266,7 +1298,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Night lights along the waterfront",
-          "caption": "Exact location unconfirmed · Zhuhai",
+          "caption": "Likely the lighthouse by the Love Post Office, Zhuhai",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -1307,6 +1339,10 @@
                   "title": "香洲区政府 — 海岸路线，候选背景资料，非本图证明"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Likely the lighthouse by the Love Post Office, Zhuhai"
             }
           }
         },
@@ -1427,7 +1463,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A garden pond beside a pavilion",
-          "caption": "Exact location unconfirmed · Hangzhou",
+          "caption": "A garden pond, possibly near West Lake, Hangzhou",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -1454,6 +1490,10 @@
                   "title": "杭州白蛇文化游线资料（雕塑题材候选，非地点证明）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A garden pond, possibly near West Lake, Hangzhou"
             }
           }
         }
@@ -1478,7 +1518,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Stone arch bridge and its reflection",
-          "caption": "Exact location unconfirmed · Wuxi",
+          "caption": "Likely Changchun Bridge at Yuantouzhu, Wuxi",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -1501,6 +1541,10 @@
                   "title": "无锡市政府 — 蠡园等景点资料（候选排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Likely Changchun Bridge at Yuantouzhu, Wuxi"
             }
           }
         },
@@ -1534,25 +1578,29 @@
           "thumbnail": "/images/travel/preview-104/wuxi-3.jpg",
           "width": 1086,
           "height": 1448,
-          "alt": "An illuminated tower above the square",
-          "caption": "Exact location unconfirmed · Wuxi",
+          "alt": "A brightly lit tower beside a footbridge and a crowded waterfront square in Wuxi",
+          "caption": "A summer evening by the water, likely on Hubin Commercial Street, Wuxi",
           "style": "manga",
           "location_check": {
-            "status": "unresolved",
-            "landmark": "具体灯光塔与广场待核实",
-            "captionZh": "灯光钢塔；具体地点待核实",
+            "status": "probable",
+            "landmark": "A summer evening by the water, likely on Hubin Commercial Street, Wuxi",
+            "captionZh": "较可能 · 湖滨商业街",
             "evidence": [
               {
-                "url": "https://www.wuxi.gov.cn/doc/2025/05/30/4583408.shtml",
-                "title": "无锡市政府 — 运河沿线光影景观（候选比对）"
+                "title": "湖滨街门店记录",
+                "url": "https://m.thepaper.cn/newsDetail_forward_20046509"
               },
               {
-                "url": "https://xcb.wuxi.gov.cn/doc/2025/05/04/4576428.shtml",
-                "title": "中共无锡市委宣传部 — 运河汇工业景观（候选比对）"
+                "title": "人民网江苏频道",
+                "url": "https://js.people.com.cn/n2/2025/0720/c358232-41296979.html"
+              },
+              {
+                "title": "江苏省委新闻网",
+                "url": "https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202507/t20250707_8502069.shtml"
               }
             ],
-            "reason": "高分图确认长条钢塔中上部菱形发光件、顶端机械装置、百威售卖车、河面步桥及商业立面，但没有可读地名。无锡夜景资料仍未找到对应结构；这是现代构筑物，不能写成妙光塔、龙光塔等古塔。",
-            "reviewedAt": "2026-11-22",
+            "reason": "原照可见“青泰”店招和“无锡加油”足球画面。月记同图拍于 2025 年 7 月 22 日。公开记录中有湖滨街 15 号的青泰门店，7 月 20 日街区启动活动，三处广场有露天大屏。暂不指定哪座广场或哪场比赛。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -1566,6 +1614,14 @@
                   "title": "无锡市政府 — 运河光影景观（候选排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "Football fans by the waterfront in Wuxi"
+            },
+            "review1217": {
+              "scope": "candidate",
+              "caption": "A summer evening by the water, likely on Hubin Commercial Street, Wuxi"
             }
           }
         }
@@ -1992,7 +2048,7 @@
           "width": 1088,
           "height": 1445,
           "alt": "A rock garden at dusk",
-          "caption": "Exact location unconfirmed · Shaoxing",
+          "caption": "A garden rockery, possibly in Shen Garden, Shaoxing",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -2015,6 +2071,10 @@
                   "title": "上海市绿化和市容管理局 — 太湖石在江南园林中的普遍应用（特征排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A garden rockery, possibly in Shen Garden, Shaoxing"
             }
           }
         },
@@ -2607,7 +2667,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A wetland below the mountains",
-          "caption": "Exact location unconfirmed · Ili Kazakh Autonomous Prefecture",
+          "caption": "Wetlands, possibly in the Tekes River valley near Zhaosu",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -2625,6 +2685,10 @@
                   "title": "昭苏县政府 — 夏塔河支流地理资料（候选排查，非照片定位证据）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Wetlands, possibly in the Tekes River valley near Zhaosu"
             }
           }
         },
@@ -2693,16 +2757,25 @@
           "thumbnail": "/images/travel/preview-104/bortala-1.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "A mountain ridge and border fence",
-          "caption": "Exact location unconfirmed · Bortala Mongol Autonomous Prefecture",
+          "alt": "A coiled wire fence follows a ridge through pink wildflowers and rolling grassland",
+          "caption": "A fence winding over the grasslands, possibly in the Alatau Mountains of Bortala",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "围栏所在地待核实；不能确认国境线",
-            "captionZh": "围栏地点待核实；国境线未证实",
-            "evidence": [],
-            "reason": "高分图显示草坡、刺丝围栏和野花，没有界碑、坐标、警示牌或可识别口岸建筑。区域存在边境草场不是这张照片位于国境的证据，无法排除景区防护、牧场或其他管制围栏。维持地点及border均未证实。",
-            "reviewedAt": "2026-11-22",
+            "landmark": "A fence winding over the grasslands, possibly in the Alatau Mountains of Bortala",
+            "captionZh": "山地候选 · 阿拉套山一带",
+            "evidence": [
+              {
+                "title": "博尔塔拉州政府 · 阿拉套山北麓地貌",
+                "url": "https://www.xjboz.gov.cn/xjboz/c125982/202208/59e6cbd17fb04c6dbb816dc62fdfd675.shtml"
+              },
+              {
+                "title": "央视 · 夏尔西里围网记录",
+                "url": "https://news.cntv.cn/society/20110613/110099.shtml"
+              }
+            ],
+            "reason": "博州阿拉套山北麓有草甸和成片的野花，夏尔希里一带也有围网记录。照片中的草坡、野花和连续围网与这类地貌相符。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -2716,6 +2789,14 @@
                   "title": "兵团在线转新疆日报 — 阿拉套山边境地理资料（候选排查）"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "A fence across the rolling grasslands of Bortala"
+            },
+            "review1217r2": {
+              "scope": "candidate",
+              "caption": "A fence winding over the grasslands, possibly in the Alatau Mountains of Bortala"
             }
           }
         },
@@ -3129,7 +3210,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Harbin · balcony concert, building unconfirmed",
-          "caption": "Harbin · balcony concert, building unconfirmed",
+          "caption": "A balcony concert, likely on Central Street, Harbin",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3176,7 +3257,11 @@
               ]
             },
             "verification_scope": "unresolved",
-            "remainingUnknown": "具体建筑、营业单位、阳台点位、街道门牌及原照拍摄日期均未坐实。工商银行字样可能为演出冠名/广告，不能据此认定为银行支行建筑。"
+            "remainingUnknown": "具体建筑、营业单位、阳台点位、街道门牌及原照拍摄日期均未坐实。工商银行字样可能为演出冠名/广告，不能据此认定为银行支行建筑。",
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A balcony concert, likely on Central Street, Harbin"
+            }
           }
         },
         {
@@ -3413,7 +3498,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A highland lake beneath storm clouds",
-          "caption": "Exact location unconfirmed · Lhasa",
+          "caption": "A highland lake, possibly Sijin La Tso near Maizhokunggar",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3442,6 +3527,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A highland lake, possibly Sijin La Tso near Maizhokunggar"
             }
           }
         },
@@ -3512,25 +3601,21 @@
           "thumbnail": "/images/travel/preview-104/nagqu-1.jpg",
           "width": 1450,
           "height": 1085,
-          "alt": "A glacier terminus above a meltwater pool",
-          "caption": "Exact location unconfirmed · Nagqu",
+          "alt": "A cave in the glacier where the ice meets a silty lake in Nagqu",
+          "caption": "An ice cave at the water’s edge, possibly near Mount Sapü, Nagqu",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "",
-            "captionZh": "那曲行程·冰川名称待核实",
+            "landmark": "An ice cave at the water’s edge, possibly near Mount Sapü, Nagqu",
+            "captionZh": "候选 · 比如县 · 萨普冰川湖一带",
             "evidence": [
               {
-                "url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202106/t20210625_248190.html",
-                "title": "西藏自治区文旅厅：萨普冰川考察记"
-              },
-              {
-                "url": "https://www.kepusky.com/kepuweb/chinesewhite/typicalglacier/18814.html",
-                "title": "科普图文：中国典型冰川景观（那曲三类冰川）"
+                "title": "西藏自治区文化和旅游厅",
+                "url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202106/t20210625_248190.html"
               }
             ],
-            "reason": "本轮对照依嘎及布加岗日冰川资料，画面没有可对应独特主峰、观景标牌或完整冰舌路线的结构。蓝色冰洞和磨蚀岩壁是冰川消融景观，不是某一冰川的专属标志。未能从局部景观建立唯一对应，保留待核实。",
-            "reviewedAt": "2026-11-22",
+            "reason": "旧图的冰体直接接触湖水，近处为裸岩和碎石。萨普冰川脚下有融水湖，且同组第二张也有这一候选。其他冰川也会有类似冰洞，无法确认内湖或拍摄岸段。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -3546,6 +3631,14 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "An ice cave at the foot of a glacier in the Nagqu region"
+            },
+            "review1217": {
+              "scope": "candidate",
+              "caption": "An ice cave at the water’s edge, possibly near Mount Sapü, Nagqu"
             }
           }
         },
@@ -3555,7 +3648,7 @@
           "width": 1086,
           "height": 1448,
           "alt": "A lake and snow-dusted mountain peaks",
-          "caption": "Exact location unconfirmed · Nagqu",
+          "caption": "A mountain lake, possibly below Mount Sapü in Biru County",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3584,6 +3677,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A mountain lake, possibly below Mount Sapü in Biru County"
             }
           }
         },
@@ -3592,21 +3689,25 @@
           "thumbnail": "/images/travel/preview-104/nagqu-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "A glacial valley under broken clouds",
-          "caption": "Exact location unconfirmed · Nagqu",
+          "alt": "A glacier descending between steep cliffs above a wooded valley in Nagqu",
+          "caption": "A wooded valley, possibly below Yiga Glacier in Lhari County",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "",
-            "captionZh": "那曲行程·冰川谷地具体地点待核实",
+            "landmark": "A wooded valley, possibly below Yiga Glacier in Lhari County",
+            "captionZh": "候选 · 嘉黎县尼屋乡 · 依嘎冰川",
             "evidence": [
               {
-                "url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202106/t20210625_248190.html",
-                "title": "西藏自治区文旅厅：萨普冰川考察记"
+                "title": "依嘎冰川实地报道",
+                "url": "https://m.thepaper.cn/newsDetail_forward_33824631"
+              },
+              {
+                "title": "藏东环线示例",
+                "url": "https://www.dianfengtubu.com/phone/outdoor/show_1026.html"
               }
             ],
-            "reason": "本轮重点比较依嘎及其他有林灌覆盖的谷地冰川。图中前景乔灌木、左侧陡崖、中央冰舌和远方尖峰可以作为今后寻找漫画前照片的比对点，但未找到可靠同角度原始照片。图像搜索还返回海螺沟、贡嘎等异地景观，不能将搜索召回当成识别结果；也不据植被类型把照片改归四川或林芝。",
-            "reviewedAt": "2026-11-22",
+            "reason": "这张的树木、谷底灌丛和宽阔冰舌区别于另外两张开阔的高山湖景。尼屋乡依嘎冰川是藏东路线上的候选。谷地植被和行程可以相互印证，但没有取得同角度山脊对照。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -3622,6 +3723,14 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "A glacier above a wooded valley on the Nagqu trip"
+            },
+            "review1217": {
+              "scope": "candidate",
+              "caption": "A wooded valley, possibly below Yiga Glacier in Lhari County"
             }
           }
         }
@@ -3672,7 +3781,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A meadow below forested slopes",
-          "caption": "Exact location unconfirmed · Chamdo",
+          "caption": "A riverside meadow, possibly near Riwoqê, Chamdo",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3696,6 +3805,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A riverside meadow, possibly near Riwoqê, Chamdo"
             }
           }
         },
@@ -3705,7 +3818,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A mountain valley seen from a rocky ridge",
-          "caption": "Exact location unconfirmed · Chamdo",
+          "caption": "A ridge overlooking the valley, possibly on Mount Zizhu",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3729,6 +3842,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A ridge overlooking the valley, possibly on Mount Zizhu"
             }
           }
         }
@@ -3792,7 +3909,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Prayer flags across open grassland",
-          "caption": "Exact location unconfirmed · Yushu Tibetan Autonomous Prefecture",
+          "caption": "Possibly the Zaxi Qiwa springs in Zadoi County, Yushu",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3821,6 +3938,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Possibly the Zaxi Qiwa springs in Zadoi County, Yushu"
             }
           }
         },
@@ -3829,21 +3950,21 @@
           "thumbnail": "/images/travel/preview-104/yushu-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Braided river channels in a broad valley",
-          "caption": "Exact location unconfirmed · Yushu Tibetan Autonomous Prefecture",
+          "alt": "A reddish river splitting into many channels around grassy islands in Yushu",
+          "caption": "Braided channels in Yushu, possibly on the Tongtian River",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "",
-            "captionZh": "玉树行程·河流及河段待核实",
+            "landmark": "Braided channels in Yushu, possibly on the Tongtian River",
+            "captionZh": "候选 · 通天河",
             "evidence": [
               {
-                "url": "https://www.guinan.gov.cn/lnb/zc1__zwgk/zc/aztfl/mzzj/content_29609300",
-                "title": "贵南县政府：长江、黄河和澜沧江的源头"
+                "title": "通天河上游考察记录",
+                "url": "https://www.tibetology.ac.cn/2026-07/28/content_43467983.htm"
               }
             ],
-            "reason": "新增注意到右前景两组岩柱和对岸尖齿状裸岩山脊，它们比河水颜色更适合作为匹配点，但尚无可靠的同一组合照片。检索长江源辫状河型研究与澜沧江源头报道，说明单凭辫状河不能选定澜沧江、通天河或当曲。没有桥名、道路牌或聚落名称支持具体河段。",
-            "reviewedAt": "2026-11-22",
+            "reason": "河水红褐、谷地开阔，多股浅水绕过草洲，与通天河部分河段夏季特征相符。未匹配到前景岩柱，不能进一步标明渡口，仍有其他河流的可能。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -3854,6 +3975,14 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "A braided river on the Yushu Plateau"
+            },
+            "review1217": {
+              "scope": "candidate",
+              "caption": "Braided channels in Yushu, possibly on the Tongtian River"
             }
           }
         }
@@ -3885,20 +4014,37 @@
           "thumbnail": "/images/travel/preview-104/golog-1.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Stars over the plateau",
-          "caption": "Exact location unconfirmed · Golog Tibetan Autonomous Prefecture",
+          "alt": "The Milky Way above a low ridge and distant lights on the Golog Plateau",
+          "caption": "The Milky Way over Golog on a journey through Sanjiangyuan",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "",
-            "captionZh": "果洛行程·星空拍摄地点待核实",
-            "evidence": [],
-            "reason": "原图复看仍只有银河、低矮暗色山脊和几处远方灯光。检索果洛黄河源湖区资料没有带来可比对的地表锚点；星空本身不唯一对应经纬度，画面也没有时间或朝向信息。保留待核实，不将星空改名为阿尼玛卿、鄂陵湖或冬给措纳湖。",
-            "reviewedAt": "2026-11-22",
+            "landmark": "The Milky Way over Golog on a journey through Sanjiangyuan",
+            "captionZh": "仅确认行程范围 · 三江源 · 果洛高原",
+            "evidence": [
+              {
+                "title": "中国天气网 · 玛多与黄河源湖区",
+                "url": "https://www.weather.com.cn/qinghai/bdly/lyjdjs/06/540929.shtml"
+              },
+              {
+                "title": "三江源国家公园 · 湖区地貌",
+                "url": "https://m.thepaper.cn/newsDetail_forward_8967131"
+              }
+            ],
+            "reason": "暗色山脊和少量灯光只能支持高原夜景的描述。相册归属果洛，图注保留三江源行程背景。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
               "references": []
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "The Milky Way over the Golog Plateau"
+            },
+            "review1217r2": {
+              "scope": "regional",
+              "caption": "The Milky Way over Golog on a journey through Sanjiangyuan"
             }
           }
         },
@@ -3908,7 +4054,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "A plateau lake at dusk",
-          "caption": "Exact location unconfirmed · Golog Tibetan Autonomous Prefecture",
+          "caption": "Dusk on a plateau lake, possibly in Madoi County",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -3937,6 +4083,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Dusk on a plateau lake, possibly in Madoi County"
             }
           }
         },
@@ -4259,7 +4409,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Limestone peaks beneath a cloudy sky",
-          "caption": "Exact location unconfirmed · Guilin",
+          "caption": "Limestone peaks, likely along the Li River near Xingping, Yangshuo",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -4288,6 +4438,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "Limestone peaks, likely along the Li River near Xingping, Yangshuo"
             }
           }
         },
@@ -5028,7 +5182,7 @@
           "width": 1448,
           "height": 1086,
           "alt": "Village and mountain slopes, anime illustration",
-          "caption": "Exact location unconfirmed · Urumqi",
+          "caption": "A village, possibly in the Nanshan foothills south of Urumqi",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
@@ -5047,6 +5201,10 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "candidate",
+              "caption": "A village, possibly in the Nanshan foothills south of Urumqi"
             }
           }
         },
@@ -5055,16 +5213,21 @@
           "thumbnail": "/images/travel/preview-104/urumqi-3.jpg",
           "width": 1448,
           "height": 1086,
-          "alt": "Golden fields beneath the clouds, anime illustration",
-          "caption": "Exact location unconfirmed · Urumqi",
+          "alt": "Golden wheat fields stretch across low hills beneath a line of utility poles",
+          "caption": "Wheat fields, possibly in the Tian Shan foothills south of Ürümqi",
           "style": "manga",
           "location_check": {
             "status": "unresolved",
-            "landmark": "",
-            "captionZh": "新疆行程·麦田具体地点待核实",
-            "evidence": [],
-            "reason": "本轮对照江布拉克天山麦海官方资料。照片有两根电线杆及远处连续低丘，没有雪山、栈道或景点牌；麦田类型符合多地农耕景观，不能将江布拉克这一搜索候选当作定位。仍无证据证明属乌鲁木齐，也不改归昌吉奇台。",
-            "reviewedAt": "2026-11-22",
+            "landmark": "Wheat fields, possibly in the Tian Shan foothills south of Ürümqi",
+            "captionZh": "区域候选 · 乌鲁木齐以南 · 天山北麓",
+            "evidence": [
+              {
+                "title": "乌鲁木齐县政府 · 地形与农业分区",
+                "url": "https://www.wlmqx.gov.cn/wlmqx/c128489/202308/655c684a845d4fd1b23708fe21fe2081.shtml"
+              }
+            ],
+            "reason": "原相册将其归入乌鲁木齐。乌鲁木齐县的规划资料列出天山北麓的丘陵和种植小麦的农牧区。图中的连片麦田与平缓起伏的地形支持这一带作为候选。",
+            "reviewedAt": "2026-12-17",
             "recheck110": {
               "status": "unresolved",
               "candidateOnly": true,
@@ -5075,6 +5238,14 @@
                   "role": "candidate_reference_not_identity_proof"
                 }
               ]
+            },
+            "review1216": {
+              "scope": "regional",
+              "caption": "Wheat fields in the foothills of northern Xinjiang"
+            },
+            "review1217r2": {
+              "scope": "candidate",
+              "caption": "Wheat fields, possibly in the Tian Shan foothills south of Ürümqi"
             }
           }
         }

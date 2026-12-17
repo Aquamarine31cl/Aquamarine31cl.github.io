@@ -23,7 +23,7 @@
     const ratio=Math.max(0,Math.min(1,Number(button.dataset.value)/Number(button.dataset.capacity)));
     let sum=0,level=165;
     for(const r of rows.slice().reverse()){sum+=r.width;if(sum>=ratio*total){level=r.y;break;}}
-    const state={button,index,level,ratio,angle:0,velocity:0,slope:0,slopeVelocity:0,
+    const state={button,index,level:ratio===1?29.6:level,ratio,angle:0,velocity:0,slope:0,slopeVelocity:0,
       vessel:button.querySelector('.wish-vessel'),fill:button.querySelector('.wish-fill'),
       liquid:button.querySelector('.wish-liquid'),surface:button.querySelector('.wish-surface')};
     state.fill.removeAttribute('transform');

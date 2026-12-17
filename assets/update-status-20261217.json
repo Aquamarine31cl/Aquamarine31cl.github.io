@@ -1,0 +1,11 @@
+{
+  "release": "travel-wishes-1217",
+  "base": "travel-1216",
+  "reviewed": 9,
+  "changedCaptions": 5,
+  "balances": [
+    222025,
+    136625
+  ],
+  "travelSHA256": "9f87daa132c78782aebb3532cb5bd09ca5374a53e1cb94116907ec8111a2e2e4"
+}

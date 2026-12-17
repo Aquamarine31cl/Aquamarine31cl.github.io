@@ -1,0 +1,12 @@
+{
+  "release": "travel-wishes-1217-r2",
+  "base": "travel-wishes-1217",
+  "reviewed": 4,
+  "candidates": 3,
+  "regional": 1,
+  "balances": [
+    222025,
+    136625
+  ],
+  "travelSHA256": "b1a813efce97fd880f50824392a9139c3122ab863671ffb13b8817f2c1e37976"
+}
